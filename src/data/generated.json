@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T13:52:39.701Z",
+  "generatedAt": "2026-12-21T23:55:58.921Z",
   "asOfDate": "2026-12-21",
   "stats": {
     "totalOrgRepos": 110,
     "indexedProducts": 66,
-    "totalStars": 346501,
+    "totalStars": 346908,
     "buildersCount": 20,
     "dispatchesCount": 189,
     "localAssetsCount": 151,
@@ -19,12 +19,12 @@
       "category": "Flagship",
       "status": "flagship",
       "featured": true,
-      "stars": 234967,
-      "forks": 32351,
+      "stars": 235076,
+      "forks": 32373,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v2.6.6",
-      "pushedAt": "2026-12-21T13:49:18Z",
+      "pushedAt": "2026-12-21T23:55:11Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "homepage": "https://opencode.ai",
       "githubUrl": "https://github.com/anomalyco/opencode",
@@ -86,8 +86,8 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14187,
-      "forks": 855,
+      "stars": 14193,
+      "forks": 858,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.9.19",
@@ -150,12 +150,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 13508,
-      "forks": 604,
+      "stars": 13584,
+      "forks": 613,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-21T13:52:12Z",
+      "pushedAt": "2026-12-21T23:55:26Z",
       "createdAt": "2026-10-22T05:51:40Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/rune",
@@ -207,12 +207,12 @@
       "category": "Native Apps",
       "status": "flagship",
       "featured": true,
-      "stars": 11347,
-      "forks": 890,
+      "stars": 11401,
+      "forks": 903,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v3.9.1",
-      "pushedAt": "2026-12-21T13:52:03Z",
+      "pushedAt": "2026-12-21T23:53:58Z",
       "createdAt": "2026-07-17T23:48:56Z",
       "homepage": "https://anoma.ly/hex",
       "githubUrl": "https://github.com/anomalyco/hex",
@@ -284,8 +284,8 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": true,
-      "stars": 2765,
-      "forks": 34,
+      "stars": 2789,
+      "forks": 35,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
@@ -332,8 +332,8 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": true,
-      "stars": 2175,
-      "forks": 66,
+      "stars": 2185,
+      "forks": 67,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.4.0",
@@ -388,12 +388,12 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 1355,
-      "forks": 67,
+      "stars": 1395,
+      "forks": 73,
       "language": "Rust",
       "license": null,
-      "latestRelease": "v1.4.0",
-      "pushedAt": "2026-12-21T13:50:34Z",
+      "latestRelease": "v1.5.0",
+      "pushedAt": "2026-12-21T23:35:44Z",
       "createdAt": "2026-12-02T21:57:58Z",
       "homepage": "https://anoma.ly/darkline",
       "githubUrl": "https://github.com/anomalyco/darkline",
@@ -433,12 +433,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1311,
-      "forks": 70,
+      "stars": 1335,
+      "forks": 71,
       "language": "Rust",
       "license": "NOASSERTION",
       "latestRelease": "v0.7.5",
-      "pushedAt": "2026-12-21T13:50:25Z",
+      "pushedAt": "2026-12-21T18:19:44Z",
       "createdAt": "2026-12-08T14:52:28Z",
       "homepage": "https://anoma.ly/baku",
       "githubUrl": "https://github.com/anomalyco/baku",
@@ -490,8 +490,8 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1182,
-      "forks": 25,
+      "stars": 1184,
+      "forks": 26,
       "language": "TypeScript",
       "license": "OFL-1.1",
       "latestRelease": "v1.002",
@@ -536,12 +536,12 @@
       "category": "Core Stack",
       "status": "new",
       "featured": true,
-      "stars": 840,
-      "forks": 27,
+      "stars": 841,
+      "forks": 28,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.20.0",
-      "pushedAt": "2026-12-21T04:46:50Z",
+      "pushedAt": "2026-12-21T15:01:07Z",
       "createdAt": "2026-11-13T23:03:51Z",
       "homepage": "https://psychoscript.com",
       "githubUrl": "https://github.com/anomalyco/psychoscript",
@@ -1017,12 +1017,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": false,
-      "stars": 8028,
-      "forks": 2439,
+      "stars": 8035,
+      "forks": 2448,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-21T12:32:10Z",
+      "pushedAt": "2026-12-21T23:47:19Z",
       "createdAt": "2025-06-04T20:51:31Z",
       "homepage": "https://models.dev",
       "githubUrl": "https://github.com/anomalyco/models.dev",
@@ -1072,7 +1072,7 @@
       "status": "active",
       "featured": false,
       "stars": 7480,
-      "forks": 324,
+      "forks": 325,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "@openauthjs/openauth@0.4.3",
@@ -1125,12 +1125,12 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 1559,
-      "forks": 121,
+      "stars": 1568,
+      "forks": 123,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.5.1",
-      "pushedAt": "2026-12-21T04:08:58Z",
+      "pushedAt": "2026-12-21T23:06:58Z",
       "createdAt": "2026-10-27T14:33:24Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/browse",
@@ -1235,12 +1235,12 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 1055,
-      "forks": 57,
+      "stars": 1073,
+      "forks": 58,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.3.8",
-      "pushedAt": "2026-12-20T20:18:31Z",
+      "pushedAt": "2026-12-21T23:26:31Z",
       "createdAt": "2026-08-05T01:18:51Z",
       "homepage": "https://anoma.ly/spaceman",
       "githubUrl": "https://github.com/anomalyco/spaceman",
@@ -1294,8 +1294,8 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 1021,
-      "forks": 39,
+      "stars": 1023,
+      "forks": 40,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
@@ -1347,8 +1347,8 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 704,
-      "forks": 54,
+      "stars": 710,
+      "forks": 56,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.7.0",
@@ -1441,57 +1441,6 @@
       "stackLayer": "runtime"
     },
     {
-      "slug": "textjs",
-      "name": "TextJS",
-      "tagline": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "description": "A React framework for apps that render in the browser console.",
-      "category": "Labs & Arcade",
-      "status": "active",
-      "featured": false,
-      "stars": 318,
-      "forks": 9,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-14T21:08:09Z",
-      "createdAt": "2026-11-02T16:23:36Z",
-      "homepage": "https://textjs.org",
-      "githubUrl": "https://github.com/anomalyco/textjs",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "adamdotdev",
-          "name": "Adam Elmore",
-          "commits": 1042
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 6
-        },
-        {
-          "handle": "iamdavidhill",
-          "name": "David Hill",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/textjs-console.png",
-      "gallery": [
-        "/assets/products/textjs-console.png",
-        "/assets/products/textjs.png",
-        "/assets/demos/devtools-opencode.jpg"
-      ],
-      "video": null,
-      "highlights": [
-        "Built by Adam Elmore (@adamdotdev) — 1,042 commits",
-        "Runs real React components, OpenCode, and even Doom inside Chrome DevTools console"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "isocast",
       "name": "IsoCast",
       "tagline": "Free, open-source OBS alternative for Apple Silicon Macs — half the CPU, per-source ISO recording, CLI & MCP.",
@@ -1499,12 +1448,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 313,
+      "stars": 319,
       "forks": 13,
       "language": "Rust",
       "license": "Apache-2.0",
       "latestRelease": "v0.0.10",
-      "pushedAt": "2026-12-19T19:03:44Z",
+      "pushedAt": "2026-12-21T16:43:56Z",
       "createdAt": "2026-10-13T21:01:59Z",
       "homepage": "https://isocast.com",
       "githubUrl": "https://github.com/anomalyco/isocast",
@@ -1553,6 +1502,57 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "textjs",
+      "name": "TextJS",
+      "tagline": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "description": "A React framework for apps that render in the browser console.",
+      "category": "Labs & Arcade",
+      "status": "active",
+      "featured": false,
+      "stars": 318,
+      "forks": 10,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-12-14T21:08:09Z",
+      "createdAt": "2026-11-02T16:23:36Z",
+      "homepage": "https://textjs.org",
+      "githubUrl": "https://github.com/anomalyco/textjs",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "adamdotdev",
+          "name": "Adam Elmore",
+          "commits": 1042
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 6
+        },
+        {
+          "handle": "iamdavidhill",
+          "name": "David Hill",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/textjs-console.png",
+      "gallery": [
+        "/assets/products/textjs-console.png",
+        "/assets/products/textjs.png",
+        "/assets/demos/devtools-opencode.jpg"
+      ],
+      "video": null,
+      "highlights": [
+        "Built by Adam Elmore (@adamdotdev) — 1,042 commits",
+        "Runs real React components, OpenCode, and even Doom inside Chrome DevTools console"
+      ],
+      "topics": [],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "nightmail",
       "name": "Nightmail",
       "tagline": "Email, finally fixed — multi-domain SMTP/IMAP platform with forwarded replies & BYO AWS.",
@@ -1561,7 +1561,7 @@
       "status": "active",
       "featured": false,
       "stars": 298,
-      "forks": 29,
+      "forks": 30,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.6.1",
@@ -1608,6 +1608,55 @@
       "topics": [
         "email"
       ],
+      "stackLayer": "apps"
+    },
+    {
+      "slug": "crypt",
+      "name": "Crypt",
+      "tagline": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
+      "description": "A local-first mail client: a server on each of your machines, any app as a window onto it.",
+      "category": "Native Apps",
+      "status": "new",
+      "featured": false,
+      "stars": 281,
+      "forks": 22,
+      "language": "C",
+      "license": null,
+      "latestRelease": "v0.1.0",
+      "pushedAt": "2026-12-21T18:30:10Z",
+      "createdAt": "2026-11-29T18:07:38Z",
+      "homepage": "https://anoma.ly/crypt",
+      "githubUrl": "https://github.com/anomalyco/crypt",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 20
+        },
+        {
+          "handle": "Tarquinen",
+          "name": "Dan Smolsky",
+          "commits": 1
+        },
+        {
+          "handle": "LukeParkerDev",
+          "name": "Luke Parker",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/crypt.svg",
+      "heroImage": "/assets/demos/crypt-demo.jpg",
+      "gallery": [
+        "/assets/demos/crypt-demo.jpg"
+      ],
+      "video": null,
+      "highlights": [
+        "Built by Ryan Vogel (@ryanvogel) — IMAP default for Gmail + automatic action notes",
+        "Currently being rewritten in Blood + Rune for native speed"
+      ],
+      "topics": [],
       "stackLayer": "apps"
     },
     {
@@ -1665,55 +1714,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "crypt",
-      "name": "Crypt",
-      "tagline": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
-      "description": "A local-first mail client: a server on each of your machines, any app as a window onto it.",
-      "category": "Native Apps",
-      "status": "new",
-      "featured": false,
-      "stars": 271,
-      "forks": 21,
-      "language": "C",
-      "license": null,
-      "latestRelease": "v0.1.0",
-      "pushedAt": "2026-12-21T12:40:46Z",
-      "createdAt": "2026-11-29T18:07:38Z",
-      "homepage": "https://anoma.ly/crypt",
-      "githubUrl": "https://github.com/anomalyco/crypt",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 20
-        },
-        {
-          "handle": "Tarquinen",
-          "name": "Dan Smolsky",
-          "commits": 1
-        },
-        {
-          "handle": "LukeParkerDev",
-          "name": "Luke Parker",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/crypt.svg",
-      "heroImage": "/assets/demos/crypt-demo.jpg",
-      "gallery": [
-        "/assets/demos/crypt-demo.jpg"
-      ],
-      "video": null,
-      "highlights": [
-        "Built by Ryan Vogel (@ryanvogel) — IMAP default for Gmail + automatic action notes",
-        "Currently being rewritten in Blood + Rune for native speed"
-      ],
-      "topics": [],
-      "stackLayer": "apps"
-    },
-    {
       "slug": "strobe",
       "name": "Strobe",
       "tagline": "Agent-native profiler that measures & explains performance across web pages, Electron, Bun/Node & any process.",
@@ -1722,7 +1722,7 @@
       "status": "new",
       "featured": false,
       "stars": 210,
-      "forks": 11,
+      "forks": 12,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.44.1",
@@ -1764,12 +1764,12 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": false,
-      "stars": 177,
+      "stars": 178,
       "forks": 6,
       "language": "Rust",
       "license": "Apache-2.0",
       "latestRelease": null,
-      "pushedAt": "2026-12-21T03:22:33Z",
+      "pushedAt": "2026-12-21T23:15:34Z",
       "createdAt": "2026-12-01T19:23:43Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/wrath",
@@ -1813,7 +1813,7 @@
       "status": "new",
       "featured": false,
       "stars": 138,
-      "forks": 13,
+      "forks": 14,
       "language": "TypeScript",
       "license": null,
       "latestRelease": "mac",
@@ -1846,6 +1846,60 @@
       ],
       "topics": [],
       "stackLayer": "apps"
+    },
+    {
+      "slug": "opencode-mobile",
+      "name": "OpenCode Mobile",
+      "tagline": "Native iOS & Android apps for approving and driving OpenCode sessions from your pocket.",
+      "description": "OpenCode for iOS and Android, the notification relay and shared packages",
+      "category": "Flagship",
+      "status": "new",
+      "featured": false,
+      "stars": 123,
+      "forks": 61,
+      "language": "Swift",
+      "license": "MIT",
+      "latestRelease": "android/v0.9.11",
+      "pushedAt": "2026-12-21T19:13:49Z",
+      "createdAt": "2026-12-03T23:41:46Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/opencode-mobile",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "Tarquinen",
+          "name": "Dan Smolsky",
+          "commits": 36
+        },
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 8
+        },
+        {
+          "handle": "adamhearn",
+          "name": "Adam Hearn",
+          "commits": 3
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 2
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/opencode.png",
+      "heroImage": "/assets/demos/opencode-mobile.jpg",
+      "gallery": [
+        "/assets/demos/opencode-mobile.jpg",
+        "/assets/products/opencode-mobile.webp"
+      ],
+      "video": null,
+      "highlights": [
+        "Swift + Android + notification relay by Dan Smolsky, Ryan Vogel & Adam Hearn"
+      ],
+      "topics": [],
+      "stackLayer": "flagship"
     },
     {
       "slug": "torpedo",
@@ -1892,60 +1946,6 @@
       ],
       "topics": [],
       "stackLayer": "infra"
-    },
-    {
-      "slug": "opencode-mobile",
-      "name": "OpenCode Mobile",
-      "tagline": "Native iOS & Android apps for approving and driving OpenCode sessions from your pocket.",
-      "description": "OpenCode for iOS and Android, the notification relay and shared packages",
-      "category": "Flagship",
-      "status": "new",
-      "featured": false,
-      "stars": 117,
-      "forks": 58,
-      "language": "Swift",
-      "license": "MIT",
-      "latestRelease": "android/v0.9.11",
-      "pushedAt": "2026-12-21T12:55:16Z",
-      "createdAt": "2026-12-03T23:41:46Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/opencode-mobile",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "Tarquinen",
-          "name": "Dan Smolsky",
-          "commits": 36
-        },
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 8
-        },
-        {
-          "handle": "adamhearn",
-          "name": "Adam Hearn",
-          "commits": 3
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 2
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/opencode.png",
-      "heroImage": "/assets/demos/opencode-mobile.jpg",
-      "gallery": [
-        "/assets/demos/opencode-mobile.jpg",
-        "/assets/products/opencode-mobile.webp"
-      ],
-      "video": null,
-      "highlights": [
-        "Swift + Android + notification relay by Dan Smolsky, Ryan Vogel & Adam Hearn"
-      ],
-      "topics": [],
-      "stackLayer": "flagship"
     },
     {
       "slug": "justice",
@@ -2030,7 +2030,7 @@
       "status": "active",
       "featured": false,
       "stars": 51,
-      "forks": 16,
+      "forks": 17,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
@@ -2085,7 +2085,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "latestRelease": "v0.0.4",
-      "pushedAt": "2026-12-21T06:07:25Z",
+      "pushedAt": "2026-12-21T22:20:42Z",
       "createdAt": "2026-12-13T00:15:33Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/thermite",
@@ -2372,11 +2372,11 @@
       "status": "new",
       "featured": false,
       "stars": 21,
-      "forks": 1,
+      "forks": 2,
       "language": "Rust",
       "license": null,
       "latestRelease": null,
-      "pushedAt": "2026-12-21T05:06:56Z",
+      "pushedAt": "2026-12-21T17:06:54Z",
       "createdAt": "2026-12-08T22:05:11Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/anomaly-rune-ui",
@@ -2457,11 +2457,11 @@
       "status": "new",
       "featured": false,
       "stars": 20,
-      "forks": 2,
+      "forks": 3,
       "language": "TypeScript",
       "license": null,
       "latestRelease": null,
-      "pushedAt": "2026-12-07T13:28:20Z",
+      "pushedAt": "2026-12-21T21:36:34Z",
       "createdAt": "2026-11-25T19:30:08Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/radiant",
@@ -2636,44 +2636,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "bank",
-      "name": "Bank",
-      "tagline": "A tiny internal currency and ledger economy for your Slack workspace.",
-      "description": "A tiny currency for your Slack",
-      "category": "Labs & Arcade",
-      "status": "experimental",
-      "featured": false,
-      "stars": 16,
-      "forks": 5,
-      "language": "TypeScript",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:45:36Z",
-      "createdAt": "2026-11-10T20:01:29Z",
-      "homepage": "https://anoma.ly/labs/bank",
-      "githubUrl": "https://github.com/anomalyco/bank",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 19
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/bank-coin.png",
-      "heroImage": "/assets/products/bank.jpg",
-      "gallery": [
-        "/assets/products/bank.jpg"
-      ],
-      "video": null,
-      "highlights": [
-        "Anomaly Labs Slack micro-economy by Dax Raad"
-      ],
-      "topics": [],
-      "stackLayer": "labs"
-    },
-    {
       "slug": "opencode-console-cli",
       "name": "OpenCode Console CLI",
       "tagline": "Connect Claude Code, Codex, Pi, DeepSeek Harness & Hermes Agent into one OpenCode Console workspace.",
@@ -2681,8 +2643,8 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 14,
-      "forks": 12,
+      "stars": 16,
+      "forks": 14,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.1.18",
@@ -2725,6 +2687,44 @@
       "stackLayer": "flagship"
     },
     {
+      "slug": "bank",
+      "name": "Bank",
+      "tagline": "A tiny internal currency and ledger economy for your Slack workspace.",
+      "description": "A tiny currency for your Slack",
+      "category": "Labs & Arcade",
+      "status": "experimental",
+      "featured": false,
+      "stars": 16,
+      "forks": 5,
+      "language": "TypeScript",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:45:36Z",
+      "createdAt": "2026-11-10T20:01:29Z",
+      "homepage": "https://anoma.ly/labs/bank",
+      "githubUrl": "https://github.com/anomalyco/bank",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 19
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/bank-coin.png",
+      "heroImage": "/assets/products/bank.jpg",
+      "gallery": [
+        "/assets/products/bank.jpg"
+      ],
+      "video": null,
+      "highlights": [
+        "Anomaly Labs Slack micro-economy by Dax Raad"
+      ],
+      "topics": [],
+      "stackLayer": "labs"
+    },
+    {
       "slug": "knobs",
       "name": "Knobs",
       "tagline": "Keyboard-first real-time tuning panels for React, Solid, DOM, and remote values.",
@@ -2733,7 +2733,7 @@
       "status": "new",
       "featured": false,
       "stars": 14,
-      "forks": 1,
+      "forks": 2,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.3.0",
@@ -3218,14 +3218,14 @@
         "deadbolt",
         "opentunnel",
         "terminal-control",
-        "textjs",
         "isocast",
+        "textjs",
         "nightmail",
         "hokum",
         "strobe",
         "grim",
-        "torpedo",
         "opencode-mobile",
+        "torpedo",
         "thorn",
         "opencode-drive",
         "thermite",
@@ -3234,8 +3234,8 @@
         "furiten",
         "radiant",
         "fiend",
-        "bank",
         "opencode-console-cli",
+        "bank",
         "casket",
         "opencode-ai"
       ],
@@ -7155,40 +7155,13 @@
       "id": "media-61"
     },
     {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/products/textjs-console.png",
-      "url": "https://textjs.org",
-      "id": "media-62"
-    },
-    {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/products/textjs.png",
-      "url": "https://textjs.org",
-      "id": "media-63"
-    },
-    {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/demos/devtools-opencode.jpg",
-      "url": "https://textjs.org",
-      "id": "media-64"
-    },
-    {
       "title": "IsoCast",
       "subtitle": "Free, open-source OBS alternative for Apple Silicon Macs — half the CPU, per-source ISO recording, CLI & MCP.",
       "productSlug": "isocast",
       "kind": "screenshot",
       "src": "/assets/products/isocast-app.png",
       "url": "https://isocast.com",
-      "id": "media-65"
+      "id": "media-62"
     },
     {
       "title": "IsoCast",
@@ -7197,6 +7170,33 @@
       "kind": "screenshot",
       "src": "/assets/products/isocast.jpg",
       "url": "https://isocast.com",
+      "id": "media-63"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/products/textjs-console.png",
+      "url": "https://textjs.org",
+      "id": "media-64"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/products/textjs.png",
+      "url": "https://textjs.org",
+      "id": "media-65"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/demos/devtools-opencode.jpg",
+      "url": "https://textjs.org",
       "id": "media-66"
     },
     {
@@ -7227,13 +7227,22 @@
       "id": "media-69"
     },
     {
+      "title": "Crypt",
+      "subtitle": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
+      "productSlug": "crypt",
+      "kind": "screenshot",
+      "src": "/assets/demos/crypt-demo.jpg",
+      "url": "https://anoma.ly/crypt",
+      "id": "media-70"
+    },
+    {
       "title": "Hokum",
       "subtitle": "Notifications for Linux Wayland that look like they belong in this decade — drawn natively with Rune.",
       "productSlug": "hokum",
       "kind": "screenshot",
       "src": "/assets/products/hokum-settings.webp",
       "url": "https://hokum.app",
-      "id": "media-70"
+      "id": "media-71"
     },
     {
       "title": "Hokum",
@@ -7242,15 +7251,6 @@
       "kind": "screenshot",
       "src": "/assets/products/hokum.png",
       "url": "https://hokum.app",
-      "id": "media-71"
-    },
-    {
-      "title": "Crypt",
-      "subtitle": "Local-first, agent-first mail client: a server on each machine, any app as a window onto it.",
-      "productSlug": "crypt",
-      "kind": "screenshot",
-      "src": "/assets/demos/crypt-demo.jpg",
-      "url": "https://anoma.ly/crypt",
       "id": "media-72"
     },
     {
@@ -7569,21 +7569,21 @@
       "id": "media-107"
     },
     {
-      "title": "Hokum Mark",
-      "subtitle": "Native Apps · Rust",
-      "productSlug": "hokum",
-      "kind": "logo",
-      "src": "/assets/logos/hokum.svg",
-      "url": "https://hokum.app",
-      "id": "media-108"
-    },
-    {
       "title": "Crypt Mark",
       "subtitle": "Native Apps · C",
       "productSlug": "crypt",
       "kind": "logo",
       "src": "/assets/logos/crypt.svg",
       "url": "https://anoma.ly/crypt",
+      "id": "media-108"
+    },
+    {
+      "title": "Hokum Mark",
+      "subtitle": "Native Apps · Rust",
+      "productSlug": "hokum",
+      "kind": "logo",
+      "src": "/assets/logos/hokum.svg",
+      "url": "https://hokum.app",
       "id": "media-109"
     },
     {
