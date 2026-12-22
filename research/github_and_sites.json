@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:04:49.744Z",
+  "generated_at": "2026-12-22T13:14:32.967Z",
   "organization": {
     "login": "anomalyco",
     "name": "Anomaly",
@@ -2981,18 +2981,18 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 235135,
-      "forks_count": 32383,
-      "open_issues_count": 4655,
+      "stars": 235256,
+      "forks_count": 32404,
+      "open_issues_count": 4626,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2025-04-30T20:08:00Z",
-      "updated_at": "2026-12-22T05:01:33Z",
-      "pushed_at": "2026-12-22T05:03:46Z",
+      "updated_at": "2026-12-22T13:06:35Z",
+      "pushed_at": "2026-12-22T13:13:48Z",
       "latest_release": {
-        "tag_name": "v2.6.6",
+        "tag_name": "v2.6.7",
         "name": "v2.6.4",
-        "published_at": "2026-12-20T07:28:46Z",
+        "published_at": "2026-12-22T10:06:34Z",
         "html_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4"
       },
       "contributors_top3": [
@@ -3415,13 +3415,13 @@
         "tui",
         "typescript"
       ],
-      "stars": 14194,
+      "stars": 14197,
       "forks_count": 858,
-      "open_issues_count": 10,
+      "open_issues_count": 11,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2025-07-21T09:35:54Z",
-      "updated_at": "2026-12-22T01:36:02Z",
+      "updated_at": "2026-12-22T12:55:00Z",
       "pushed_at": "2026-12-18T05:57:59Z",
       "latest_release": {
         "tag_name": "v0.9.19",
@@ -3568,14 +3568,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 13640,
-      "forks_count": 613,
-      "open_issues_count": 197,
+      "stars": 13886,
+      "forks_count": 618,
+      "open_issues_count": 229,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-22T05:51:40Z",
-      "updated_at": "2026-12-22T04:56:21Z",
-      "pushed_at": "2026-12-22T05:04:29Z",
+      "updated_at": "2026-12-22T13:08:53Z",
+      "pushed_at": "2026-12-22T13:13:39Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -3719,14 +3719,14 @@
         "voice-dictation",
         "whisper"
       ],
-      "stars": 11426,
-      "forks_count": 908,
-      "open_issues_count": 770,
+      "stars": 11490,
+      "forks_count": 910,
+      "open_issues_count": 775,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-07-17T23:48:56Z",
-      "updated_at": "2026-12-22T05:01:27Z",
-      "pushed_at": "2026-12-22T03:33:26Z",
+      "updated_at": "2026-12-22T13:01:45Z",
+      "pushed_at": "2026-12-22T13:13:03Z",
       "latest_release": {
         "tag_name": "v3.9.1",
         "name": "Hex 3.9.0",
@@ -3893,14 +3893,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 8040,
-      "forks_count": 2451,
-      "open_issues_count": 540,
+      "stars": 8044,
+      "forks_count": 2453,
+      "open_issues_count": 557,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2025-06-04T20:51:31Z",
-      "updated_at": "2026-12-22T03:47:27Z",
-      "pushed_at": "2026-12-22T04:31:17Z",
+      "updated_at": "2026-12-22T10:15:29Z",
+      "pushed_at": "2026-12-22T12:35:44Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -4239,13 +4239,13 @@
         "refinement-types",
         "systems-programming"
       ],
-      "stars": 2799,
+      "stars": 2818,
       "forks_count": 35,
-      "open_issues_count": 17,
+      "open_issues_count": 18,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-12-12T01:26:58Z",
-      "updated_at": "2026-12-22T04:00:00Z",
+      "updated_at": "2026-12-22T13:11:22Z",
       "pushed_at": "2026-12-13T22:36:04Z",
       "latest_release": null,
       "contributors_top3": [
@@ -4336,14 +4336,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 2189,
+      "stars": 2195,
       "forks_count": 68,
-      "open_issues_count": 39,
+      "open_issues_count": 96,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-12-10T17:27:35Z",
-      "updated_at": "2026-12-22T04:43:19Z",
-      "pushed_at": "2026-12-22T04:23:41Z",
+      "updated_at": "2026-12-22T13:04:02Z",
+      "pushed_at": "2026-12-22T12:04:51Z",
       "latest_release": {
         "tag_name": "v0.4.0",
         "name": "v0.4.0",
@@ -4448,14 +4448,14 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 1571,
+      "stars": 1574,
       "forks_count": 124,
       "open_issues_count": 55,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-27T14:33:24Z",
-      "updated_at": "2026-12-22T03:22:25Z",
-      "pushed_at": "2026-12-22T04:58:58Z",
+      "updated_at": "2026-12-22T10:17:47Z",
+      "pushed_at": "2026-12-22T11:38:29Z",
       "latest_release": {
         "tag_name": "v0.5.1",
         "name": "v0.5.1",
@@ -4670,13 +4670,13 @@
       "fork": false,
       "language": "TypeScript",
       "topics": [],
-      "stars": 1184,
+      "stars": 1185,
       "forks_count": 26,
       "open_issues_count": 6,
       "license": "OFL-1.1",
       "default_branch": "dev",
       "created_at": "2026-11-17T19:44:53Z",
-      "updated_at": "2026-12-21T15:30:54Z",
+      "updated_at": "2026-12-22T10:28:58Z",
       "pushed_at": "2026-12-12T00:31:43Z",
       "latest_release": {
         "tag_name": "v1.002",
@@ -4855,14 +4855,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 1343,
-      "forks_count": 71,
-      "open_issues_count": 26,
+      "stars": 1363,
+      "forks_count": 72,
+      "open_issues_count": 31,
       "license": "NOASSERTION",
       "default_branch": "dev",
       "created_at": "2026-12-08T14:52:28Z",
-      "updated_at": "2026-12-22T04:58:19Z",
-      "pushed_at": "2026-12-22T01:08:16Z",
+      "updated_at": "2026-12-22T13:00:41Z",
+      "pushed_at": "2026-12-22T13:01:51Z",
       "latest_release": {
         "tag_name": "v0.7.5",
         "name": "Baku 0.7.5",
@@ -4977,7 +4977,7 @@
       "topics": [],
       "stars": 1025,
       "forks_count": 40,
-      "open_issues_count": 54,
+      "open_issues_count": 55,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-10-15T17:49:45Z",
@@ -5086,13 +5086,13 @@
         "rust",
         "tiling-window-manager"
       ],
-      "stars": 1078,
-      "forks_count": 60,
-      "open_issues_count": 83,
+      "stars": 1091,
+      "forks_count": 62,
+      "open_issues_count": 84,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-08-05T01:18:51Z",
-      "updated_at": "2026-12-22T04:52:05Z",
+      "updated_at": "2026-12-22T12:15:39Z",
       "pushed_at": "2026-12-21T23:26:31Z",
       "latest_release": {
         "tag_name": "v0.3.8",
@@ -5247,14 +5247,14 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 842,
+      "stars": 843,
       "forks_count": 29,
-      "open_issues_count": 27,
+      "open_issues_count": 25,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-13T23:03:51Z",
-      "updated_at": "2026-12-22T01:30:06Z",
-      "pushed_at": "2026-12-22T04:59:30Z",
+      "updated_at": "2026-12-22T06:01:13Z",
+      "pushed_at": "2026-12-22T08:20:51Z",
       "latest_release": {
         "tag_name": "v0.20.0",
         "name": "v0.20.0",
@@ -5424,13 +5424,13 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 711,
+      "stars": 712,
       "forks_count": 56,
       "open_issues_count": 9,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-03-30T01:13:31Z",
-      "updated_at": "2026-12-22T03:02:25Z",
+      "updated_at": "2026-12-22T12:20:32Z",
       "pushed_at": "2026-12-17T19:29:23Z",
       "latest_release": {
         "tag_name": "v0.7.0",
@@ -5781,14 +5781,14 @@
         "streaming",
         "video-recording"
       ],
-      "stars": 321,
+      "stars": 322,
       "forks_count": 13,
-      "open_issues_count": 16,
+      "open_issues_count": 19,
       "license": "Apache-2.0",
       "default_branch": "main",
       "created_at": "2026-10-13T21:01:59Z",
-      "updated_at": "2026-12-22T02:41:03Z",
-      "pushed_at": "2026-12-22T05:00:29Z",
+      "updated_at": "2026-12-22T07:58:55Z",
+      "pushed_at": "2026-12-22T12:05:20Z",
       "latest_release": {
         "tag_name": "v0.0.10",
         "name": "Isocast 0.0.10 Alpha",
@@ -6119,13 +6119,13 @@
         "email"
       ],
       "stars": 300,
-      "forks_count": 30,
+      "forks_count": 31,
       "open_issues_count": 98,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-09T22:09:40Z",
       "updated_at": "2026-12-22T02:38:56Z",
-      "pushed_at": "2026-12-22T02:48:27Z",
+      "pushed_at": "2026-12-22T12:41:43Z",
       "latest_release": {
         "tag_name": "v0.6.1",
         "name": "v0.6.1",
@@ -6328,7 +6328,7 @@
       "topics": [],
       "stars": 210,
       "forks_count": 12,
-      "open_issues_count": 8,
+      "open_issues_count": 9,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-10-31T02:40:50Z",
@@ -6408,12 +6408,12 @@
       "topics": [],
       "stars": 285,
       "forks_count": 23,
-      "open_issues_count": 56,
+      "open_issues_count": 58,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-29T18:07:38Z",
       "updated_at": "2026-12-22T01:44:36Z",
-      "pushed_at": "2026-12-22T04:40:08Z",
+      "pushed_at": "2026-12-22T12:34:15Z",
       "latest_release": {
         "tag_name": "v0.1.0",
         "name": "Crypt 0.1.0",
@@ -6816,14 +6816,14 @@
       "fork": false,
       "language": "Swift",
       "topics": [],
-      "stars": 124,
+      "stars": 127,
       "forks_count": 61,
-      "open_issues_count": 180,
+      "open_issues_count": 182,
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-12-03T23:41:46Z",
-      "updated_at": "2026-12-22T04:34:32Z",
-      "pushed_at": "2026-12-22T00:08:54Z",
+      "updated_at": "2026-12-22T10:53:35Z",
+      "pushed_at": "2026-12-22T12:59:52Z",
       "latest_release": {
         "tag_name": "android/v0.9.11",
         "name": "Android v0.9.11",
@@ -6914,14 +6914,14 @@
       "fork": false,
       "language": "Shell",
       "topics": [],
-      "stars": 94,
+      "stars": 95,
       "forks_count": 1,
       "open_issues_count": 3,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-12-15T03:20:27Z",
-      "updated_at": "2026-12-22T01:25:18Z",
-      "pushed_at": "2026-12-22T03:57:42Z",
+      "updated_at": "2026-12-22T07:59:16Z",
+      "pushed_at": "2026-12-22T05:49:41Z",
       "latest_release": {
         "tag_name": "v0.3.8",
         "name": "Thorn 0.3.8",
@@ -6965,8 +6965,8 @@
       "language": "TypeScript",
       "topics": [],
       "stars": 51,
-      "forks_count": 17,
-      "open_issues_count": 35,
+      "forks_count": 18,
+      "open_issues_count": 36,
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-07-01T19:31:05Z",
@@ -7216,7 +7216,7 @@
       "topics": [],
       "stars": 29,
       "forks_count": 2,
-      "open_issues_count": 2,
+      "open_issues_count": 3,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-11-04T17:14:05Z",
@@ -7411,7 +7411,7 @@
       "license": "MIT",
       "default_branch": "main",
       "created_at": "2026-12-16T06:45:33Z",
-      "updated_at": "2026-12-19T05:29:28Z",
+      "updated_at": "2026-12-22T10:10:48Z",
       "pushed_at": "2026-12-16T16:14:27Z",
       "latest_release": null,
       "contributors_top3": [
@@ -7780,7 +7780,7 @@
       "default_branch": "main",
       "created_at": "2026-12-08T22:05:11Z",
       "updated_at": "2026-12-22T02:40:36Z",
-      "pushed_at": "2026-12-21T17:06:54Z",
+      "pushed_at": "2026-12-22T05:12:08Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -7980,7 +7980,7 @@
       "language": "TypeScript",
       "topics": [],
       "stars": 16,
-      "forks_count": 14,
+      "forks_count": 15,
       "open_issues_count": 15,
       "license": "MIT",
       "default_branch": "dev",
@@ -8310,18 +8310,18 @@
       "fork": false,
       "language": "Rust",
       "topics": [],
-      "stars": 1424,
-      "forks_count": 76,
-      "open_issues_count": 37,
+      "stars": 1464,
+      "forks_count": 77,
+      "open_issues_count": 40,
       "license": null,
       "default_branch": "dev",
       "created_at": "2026-12-02T21:57:58Z",
-      "updated_at": "2026-12-22T04:56:54Z",
-      "pushed_at": "2026-12-22T05:01:32Z",
+      "updated_at": "2026-12-22T13:12:40Z",
+      "pushed_at": "2026-12-22T13:05:19Z",
       "latest_release": {
-        "tag_name": "v1.5.0",
+        "tag_name": "v1.5.2",
         "name": "Darkline iOS · c5c7ec94f3b7",
-        "published_at": "2026-12-21T18:58:53Z",
+        "published_at": "2026-12-22T12:27:40Z",
         "prerelease": true,
         "html_url": "https://github.com/anomalyco/darkline/releases/tag/ios-beta-c5c7ec94f3b7"
       },
@@ -8508,7 +8508,7 @@
       "license": "MIT",
       "default_branch": "dev",
       "created_at": "2026-11-04T17:45:01Z",
-      "updated_at": "2026-12-21T18:37:57Z",
+      "updated_at": "2026-12-22T10:50:35Z",
       "pushed_at": "2026-12-16T01:21:15Z",
       "latest_release": {
         "tag_name": "v0.0.0-dev-611",
@@ -9308,8 +9308,8 @@
         "sst"
       ],
       "stars": 3678,
-      "forks_count": 425,
-      "open_issues_count": 128,
+      "forks_count": 426,
+      "open_issues_count": 129,
       "license": "MIT",
       "default_branch": "master",
       "created_at": "2017-01-18T00:44:21Z",
@@ -10699,7 +10699,7 @@
       "default_branch": "dev",
       "created_at": "2026-12-15T02:31:59Z",
       "updated_at": "2026-12-16T04:57:31Z",
-      "pushed_at": "2026-12-22T04:01:12Z",
+      "pushed_at": "2026-12-22T05:11:02Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -10744,7 +10744,7 @@
       "default_branch": "master",
       "created_at": "2023-11-16T21:34:34Z",
       "updated_at": "2026-11-19T22:45:01Z",
-      "pushed_at": "2026-12-20T07:25:11Z",
+      "pushed_at": "2026-12-22T10:00:52Z",
       "latest_release": null,
       "contributors_top3": [
         {
@@ -11097,9 +11097,9 @@
       "html_url": "https://github.com/anomalyco/opencode",
       "language": "Rust",
       "name": "opencode",
-      "stars": 235135,
+      "stars": 235256,
       "topics": [],
-      "updated_at": "2026-12-22T05:01:33Z"
+      "updated_at": "2026-12-22T13:06:35Z"
     },
     {
       "archived": false,
@@ -11119,7 +11119,7 @@
       "html_url": "https://github.com/anomalyco/opentui",
       "language": "TypeScript",
       "name": "opentui",
-      "stars": 14194,
+      "stars": 14197,
       "topics": [
         "library",
         "open-source",
@@ -11130,7 +11130,7 @@
         "tui",
         "typescript"
       ],
-      "updated_at": "2026-12-22T01:36:02Z"
+      "updated_at": "2026-12-22T12:55:00Z"
     },
     {
       "archived": false,
@@ -11139,9 +11139,9 @@
       "html_url": "https://github.com/anomalyco/rune",
       "language": "Rust",
       "name": "rune",
-      "stars": 13640,
+      "stars": 13886,
       "topics": [],
-      "updated_at": "2026-12-22T04:56:21Z"
+      "updated_at": "2026-12-22T13:08:53Z"
     },
     {
       "archived": false,
@@ -11150,7 +11150,7 @@
       "html_url": "https://github.com/anomalyco/hex",
       "language": "Rust",
       "name": "hex",
-      "stars": 11426,
+      "stars": 11490,
       "topics": [
         "dictation",
         "linux",
@@ -11168,7 +11168,7 @@
         "voice-dictation",
         "whisper"
       ],
-      "updated_at": "2026-12-22T05:01:27Z"
+      "updated_at": "2026-12-22T13:01:45Z"
     },
     {
       "archived": false,
@@ -11177,9 +11177,9 @@
       "html_url": "https://github.com/anomalyco/models.dev",
       "language": "TypeScript",
       "name": "models.dev",
-      "stars": 8040,
+      "stars": 8044,
       "topics": [],
-      "updated_at": "2026-12-22T03:47:27Z"
+      "updated_at": "2026-12-22T10:15:29Z"
     },
     {
       "archived": false,
@@ -11215,9 +11215,9 @@
       "html_url": "https://github.com/anomalyco/opencode-rune",
       "language": "Rust",
       "name": "opencode-rune",
-      "stars": 2950,
+      "stars": 2947,
       "topics": [],
-      "updated_at": "2026-12-21T18:37:57Z"
+      "updated_at": "2026-12-22T10:50:35Z"
     },
     {
       "archived": false,
@@ -11226,7 +11226,7 @@
       "html_url": "https://github.com/anomalyco/blood",
       "language": null,
       "name": "blood",
-      "stars": 2799,
+      "stars": 2818,
       "topics": [
         "algebraic-effects",
         "blood",
@@ -11236,7 +11236,7 @@
         "refinement-types",
         "systems-programming"
       ],
-      "updated_at": "2026-12-22T04:00:00Z"
+      "updated_at": "2026-12-22T13:11:22Z"
     },
     {
       "archived": false,
@@ -11245,9 +11245,9 @@
       "html_url": "https://github.com/anomalyco/tear",
       "language": "TypeScript",
       "name": "tear",
-      "stars": 2189,
+      "stars": 2195,
       "topics": [],
-      "updated_at": "2026-12-22T04:43:19Z"
+      "updated_at": "2026-12-22T13:04:02Z"
     },
     {
       "archived": true,
@@ -11270,9 +11270,9 @@
       "html_url": "https://github.com/anomalyco/browse",
       "language": "TypeScript",
       "name": "browse",
-      "stars": 1571,
+      "stars": 1574,
       "topics": [],
-      "updated_at": "2026-12-22T03:22:25Z"
+      "updated_at": "2026-12-22T10:17:47Z"
     },
     {
       "archived": false,
@@ -11281,9 +11281,9 @@
       "html_url": "https://github.com/anomalyco/darkline",
       "language": "Rust",
       "name": "darkline",
-      "stars": 1424,
+      "stars": 1464,
       "topics": [],
-      "updated_at": "2026-12-22T04:56:54Z"
+      "updated_at": "2026-12-22T13:12:40Z"
     },
     {
       "archived": false,
@@ -11303,9 +11303,9 @@
       "html_url": "https://github.com/anomalyco/baku",
       "language": "Rust",
       "name": "baku",
-      "stars": 1343,
+      "stars": 1363,
       "topics": [],
-      "updated_at": "2026-12-22T04:58:19Z"
+      "updated_at": "2026-12-22T13:00:41Z"
     },
     {
       "archived": false,
@@ -11314,9 +11314,9 @@
       "html_url": "https://github.com/anomalyco/openmono",
       "language": "TypeScript",
       "name": "openmono",
-      "stars": 1184,
+      "stars": 1185,
       "topics": [],
-      "updated_at": "2026-12-21T15:30:54Z"
+      "updated_at": "2026-12-22T10:28:58Z"
     },
     {
       "archived": false,
@@ -11325,13 +11325,13 @@
       "html_url": "https://github.com/anomalyco/spaceman",
       "language": "Rust",
       "name": "spaceman",
-      "stars": 1078,
+      "stars": 1091,
       "topics": [
         "macos",
         "rust",
         "tiling-window-manager"
       ],
-      "updated_at": "2026-12-22T04:52:05Z"
+      "updated_at": "2026-12-22T12:15:39Z"
     },
     {
       "archived": false,
@@ -11351,9 +11351,9 @@
       "html_url": "https://github.com/anomalyco/psychoscript",
       "language": "Rust",
       "name": "psychoscript",
-      "stars": 842,
+      "stars": 843,
       "topics": [],
-      "updated_at": "2026-12-22T01:30:06Z"
+      "updated_at": "2026-12-22T06:01:13Z"
     },
     {
       "archived": false,
@@ -11377,9 +11377,9 @@
       "html_url": "https://github.com/anomalyco/opentunnel",
       "language": "Rust",
       "name": "opentunnel",
-      "stars": 711,
+      "stars": 712,
       "topics": [],
-      "updated_at": "2026-12-22T03:02:25Z"
+      "updated_at": "2026-12-22T12:20:32Z"
     },
     {
       "archived": true,
@@ -11410,7 +11410,7 @@
       "html_url": "https://github.com/anomalyco/isocast",
       "language": "Rust",
       "name": "isocast",
-      "stars": 321,
+      "stars": 322,
       "topics": [
         "apple-silicon",
         "iso-recording",
@@ -11428,7 +11428,7 @@
         "streaming",
         "video-recording"
       ],
-      "updated_at": "2026-12-22T02:41:03Z"
+      "updated_at": "2026-12-22T07:58:55Z"
     },
     {
       "archived": false,
@@ -11566,9 +11566,9 @@
       "html_url": "https://github.com/anomalyco/opencode-mobile",
       "language": "Swift",
       "name": "opencode-mobile",
-      "stars": 124,
+      "stars": 127,
       "topics": [],
-      "updated_at": "2026-12-22T04:34:32Z"
+      "updated_at": "2026-12-22T10:53:35Z"
     },
     {
       "archived": true,
@@ -11613,9 +11613,9 @@
       "html_url": "https://github.com/anomalyco/thorn",
       "language": "Shell",
       "name": "thorn",
-      "stars": 94,
+      "stars": 95,
       "topics": [],
-      "updated_at": "2026-12-22T01:25:18Z"
+      "updated_at": "2026-12-22T07:59:16Z"
     },
     {
       "archived": false,
@@ -11825,17 +11825,6 @@
     },
     {
       "archived": false,
-      "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
-      "homepage": "",
-      "html_url": "https://github.com/anomalyco/bpack",
-      "language": "Python",
-      "name": "bpack",
-      "stars": 22,
-      "topics": [],
-      "updated_at": "2026-12-19T05:29:28Z"
-    },
-    {
-      "archived": false,
       "description": "Alpha shared Anomaly UI components and showcase built on Rune",
       "homepage": "",
       "html_url": "https://github.com/anomalyco/anomaly-rune-ui",
@@ -11855,6 +11844,17 @@
       "stars": 22,
       "topics": [],
       "updated_at": "2026-12-22T02:45:48Z"
+    },
+    {
+      "archived": false,
+      "description": "Build Linux OCI images from Dockerfiles in Blood, without Docker, BuildKit or a daemon.",
+      "homepage": "",
+      "html_url": "https://github.com/anomalyco/bpack",
+      "language": "Python",
+      "name": "bpack",
+      "stars": 21,
+      "topics": [],
+      "updated_at": "2026-12-22T10:10:48Z"
     },
     {
       "archived": false,
