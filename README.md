@@ -45,3 +45,18 @@ bun run build
 # Deploy to anomaly.minpeter.com
 cf deploy
 ```
+
+## Contributing
+
+PRs are welcome — please open one focused PR per feature or data layer so reviews stay clean.
+
+- **Data pipeline**: Raw inputs live in `research/*.json` and compile via `scripts/compile-data.ts` into `src/data/generated.json` (client bundle) and `src/data/workerCatalog.json` (Cloudflare Worker). Keep `src/data/generated.json` compact; put large or optional payloads under `public/` and load them on demand.
+- **Types & live sync**: Extend `AnomalyDataset` in `src/data/types.ts` compatibly and keep `worker/live.ts` within GitHub REST API rate limits (ETag + KV caching; heavy historical/PR aggregation belongs in `scripts/sync-live.ts` / GitHub Actions).
+- **Routing & UI state**: Match the monochrome dark-deep visual style, persist filter/view state in URL query params via `nuqs` (omitting defaults), and register any new top-level routes in `cloudflare.config.ts` (`runWorkerFirst`) + `worker/og.ts` for OG injection.
+- **Verification**: Run `bun test` and `bun run build` before opening a PR (plus `bun run generate-og` if products or builders change).
+
+## License
+
+The source code, data pipeline, and build scripts in this repository are licensed under the [MIT License](./LICENSE).
+
+Third-party product names, logos, wordmarks, screenshots, films, and trademarks in `public/assets/` remain the property of their respective owners (Anomaly, OpenCode, and individual builders).
