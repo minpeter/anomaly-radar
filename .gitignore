@@ -3,6 +3,7 @@ node_modules/
 
 # Build & deploy outputs
 dist/
+storybook-static/
 .cloudflare/
 *.tsbuildinfo
 
