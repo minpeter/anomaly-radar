@@ -127,7 +127,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
           <h1 className="anomaly-display text-4xl sm:text-6xl text-white">
             Field log.
           </h1>
-          <p className="max-w-sm text-[13px] leading-relaxed text-white/48 md:text-right">
+          <p className="max-w-sm text-[13px] leading-relaxed text-white/66 md:text-right">
             {dataset.dispatches.length} release notes, clips, and demos from
             Anomaly and its builders, newest first.
           </p>
@@ -136,18 +136,18 @@ export function FeedPage({ dataset }: FeedPageProps) {
         {/* Quiet filter bar */}
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
           <div className="relative flex-1 min-w-[220px] max-w-md border-b border-white/[0.18] focus-within:border-white/70 transition-colors">
-            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/35" />
+            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/58" />
             <input
               ref={searchRef}
               type="text"
               value={filters.q}
               onChange={(e) => setFilters({ q: e.target.value })}
               placeholder="Filter dispatches..."
-              className="w-full bg-transparent py-2 pr-3 pl-6 text-[13px] text-white placeholder:text-white/32 focus-visible:outline-none"
+              className="w-full bg-transparent py-2 pr-3 pl-6 text-[13px] text-white placeholder:text-white/58 focus-visible:outline-none"
             />
           </div>
 
-          <div className="flex flex-wrap items-center gap-5 text-[12px] text-white/50">
+          <div className="flex flex-wrap items-center gap-5 text-[12px] text-white/66">
             <MinimalSelect
               ariaLabel="Filter feed by account"
               value={filters.builder}
@@ -182,7 +182,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                   className={`cursor-pointer capitalize transition-colors ${
                     filters.media === m
                       ? "text-white"
-                      : "text-white/40 hover:text-white/80"
+                      : "text-white/62 hover:text-white/80"
                   }`}
                 >
                   {m === "video" ? "Films" : m === "image" ? "Stills" : "All"}
@@ -198,13 +198,13 @@ export function FeedPage({ dataset }: FeedPageProps) {
                 onClick={() =>
                   setFilters({ q: "", builder: "all", media: "all" })
                 }
-                className="cursor-pointer text-white/45 underline decoration-white/25 underline-offset-4 hover:text-white"
+                className="cursor-pointer text-white/66 underline decoration-white/25 underline-offset-4 hover:text-white"
               >
                 Reset
               </button>
             )}
 
-            <span className="font-mono-tech text-[11px] text-white/35">
+            <span className="font-mono-tech text-[11px] text-white/58">
               {filtered.length}
             </span>
           </div>
@@ -219,7 +219,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
           >
             <div className="lg:sticky lg:top-20 lg:self-start">
               <div className="font-mono-tech text-xs text-white/75">{date}</div>
-              <div className="mt-1 font-mono-tech text-[11px] text-white/32">
+              <div className="mt-1 font-mono-tech text-[11px] text-white/58">
                 {entries.length} {entries.length === 1 ? "entry" : "entries"}
               </div>
             </div>
@@ -250,7 +250,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                         <span className="font-medium text-white/90">
                           {d.builderName}
                         </span>
-                        <span className="font-mono-tech text-[11px] text-white/38">
+                        <span className="font-mono-tech text-[11px] text-white/62">
                           @{d.builderHandle}
                         </span>
                         {d.productSlug ? (
@@ -262,7 +262,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                             {d.productName}
                           </button>
                         ) : (
-                          <span className="text-white/45">{d.productName}</span>
+                          <span className="text-white/66">{d.productName}</span>
                         )}
                       </div>
 
@@ -270,7 +270,7 @@ export function FeedPage({ dataset }: FeedPageProps) {
                         {d.summary}
                       </p>
 
-                      <div className="flex items-center gap-5 pt-1 text-xs text-white/40">
+                      <div className="flex items-center gap-5 pt-1 text-xs text-white/62">
                         <a
                           href={d.tweetUrl}
                           target="_blank"

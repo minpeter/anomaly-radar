@@ -6,9 +6,9 @@
     --surface: #0a0a0b;
     --surface-plate: #0d0d0f;
     --ink: #fafafa;
-    --ink-secondary: rgba(250, 250, 250, 0.64);
-    --ink-muted: rgba(250, 250, 250, 0.42);
-    --ink-faint: rgba(250, 250, 250, 0.24);
+    --ink-secondary: rgba(250, 250, 250, 0.76);
+    --ink-muted: #9a9aa0;
+    --ink-faint: #8e8e93;
     --rule: rgba(255, 255, 255, 0.12);
     --rule-subtle: rgba(255, 255, 255, 0.08);
     --focus-ring: rgba(255, 255, 255, 0.72);

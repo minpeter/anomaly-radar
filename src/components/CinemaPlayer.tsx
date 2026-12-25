@@ -116,7 +116,7 @@ export function CinemaPlayer({
         />
       ) : (
         <div className="absolute inset-0 flex h-full w-full items-center justify-center bg-[#0b0b0c]">
-          <span className="anomaly-heading text-lg text-white/30">{title}</span>
+          <span className="anomaly-heading text-lg text-white/58">{title}</span>
         </div>
       )}
 

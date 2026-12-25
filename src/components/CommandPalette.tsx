@@ -303,26 +303,26 @@ export function CommandPalette({
       >
         {/* Search header */}
         <div className="flex items-center gap-3 border-b border-white/[0.1] px-4 py-3.5">
-          <Search className="h-4 w-4 shrink-0 text-white/40" />
+          <Search className="h-4 w-4 shrink-0 text-white/62" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={`Search ${dataset.stats.indexedProducts} releases, ${dataset.stats.dispatchesCount} dispatches, builders — or try by:thdxr lang:blood`}
-            className="w-full bg-transparent text-sm text-white placeholder:text-white/35 focus-visible:outline-none"
+            className="w-full bg-transparent text-sm text-white placeholder:text-white/58 focus-visible:outline-none"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery("")}
               aria-label="Clear"
-              className="cursor-pointer p-1 text-white/40 hover:text-white"
+              className="cursor-pointer p-1 text-white/62 hover:text-white"
             >
               <X className="h-3.5 w-3.5" />
             </button>
           )}
-          <kbd className="hidden sm:inline font-mono-tech border border-white/[0.12] px-1.5 py-0.5 text-[10px] text-white/38">
+          <kbd className="hidden sm:inline font-mono-tech border border-white/[0.12] px-1.5 py-0.5 text-[10px] text-white/62">
             ESC
           </kbd>
         </div>
@@ -331,7 +331,7 @@ export function CommandPalette({
         <div className="no-scrollbar flex items-center gap-2 overflow-x-auto border-b border-white/[0.07] bg-white/[0.015] px-4 py-2 font-mono-tech text-[10px]">
           {parsed.tokens.length > 0 ? (
             <>
-              <span className="shrink-0 uppercase tracking-[0.1em] text-white/32">
+              <span className="shrink-0 uppercase tracking-[0.1em] text-white/58">
                 Active facets:
               </span>
               {parsed.tokens.map((t, i) => (
@@ -345,7 +345,7 @@ export function CommandPalette({
             </>
           ) : (
             <>
-              <span className="shrink-0 uppercase tracking-[0.1em] text-white/32">
+              <span className="shrink-0 uppercase tracking-[0.1em] text-white/58">
                 Facets:
               </span>
               {FACET_SUGGESTIONS.map((s) => (
@@ -353,7 +353,7 @@ export function CommandPalette({
                   key={s}
                   type="button"
                   onClick={() => appendFacetToken(s)}
-                  className="shrink-0 cursor-pointer border border-white/[0.1] px-1.5 py-0.5 text-white/48 transition-colors hover:border-white/35 hover:text-white"
+                  className="shrink-0 cursor-pointer border border-white/[0.1] px-1.5 py-0.5 text-white/66 transition-colors hover:border-white/35 hover:text-white"
                 >
                   {s}
                 </button>
@@ -365,7 +365,7 @@ export function CommandPalette({
         {/* Results */}
         <div className="max-h-[58vh] overflow-y-auto py-2">
           {results.length === 0 ? (
-            <div className="px-4 py-12 text-center text-xs text-white/40">
+            <div className="px-4 py-12 text-center text-xs text-white/62">
               No matching releases, dispatches, builders, or views.
             </div>
           ) : (
@@ -398,7 +398,7 @@ export function CommandPalette({
               return (
                 <div key={key}>
                   {showGroupLabel && (
-                    <div className="px-4 pt-2.5 pb-1.5 anomaly-eyebrow text-[10px] text-white/35">
+                    <div className="px-4 pt-2.5 pb-1.5 anomaly-eyebrow text-[10px] text-white/58">
                       {groupLabel}
                     </div>
                   )}
@@ -419,18 +419,18 @@ export function CommandPalette({
                       <>
                         <div className="flex min-w-0 items-center gap-2.5">
                           {item.id === "apply-index-facets" ? (
-                            <Filter className="h-3.5 w-3.5 shrink-0 text-white/55" />
+                            <Filter className="h-3.5 w-3.5 shrink-0 text-white/66" />
                           ) : (
-                            <Sparkles className="h-3.5 w-3.5 shrink-0 text-white/55" />
+                            <Sparkles className="h-3.5 w-3.5 shrink-0 text-white/66" />
                           )}
                           <span className="truncate text-sm text-white/92">
                             {item.label}
                           </span>
-                          <span className="hidden sm:inline truncate text-xs text-white/38">
+                          <span className="hidden sm:inline truncate text-xs text-white/62">
                             {item.hint}
                           </span>
                         </div>
-                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/35" />
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/58" />
                       </>
                     ) : item.kind === "product" ? (
                       <>
@@ -442,18 +442,18 @@ export function CommandPalette({
                             eager
                           />
                           {item.product.video && (
-                            <Play className="h-2.5 w-2.5 shrink-0 fill-current text-white/38" />
+                            <Play className="h-2.5 w-2.5 shrink-0 fill-current text-white/62" />
                           )}
                           {item.product.live?.hasNewRelease && (
                             <span className="font-mono-tech shrink-0 border border-white/25 px-1 py-0.2 text-[9px] uppercase text-white/75">
                               New
                             </span>
                           )}
-                          <span className="hidden sm:inline truncate text-xs text-white/40">
+                          <span className="hidden sm:inline truncate text-xs text-white/62">
                             {item.product.tagline}
                           </span>
                         </div>
-                        <span className="font-mono-tech shrink-0 text-[11px] text-white/38">
+                        <span className="font-mono-tech shrink-0 text-[11px] text-white/62">
                           {item.product.stars > 0
                             ? formatNumber(item.product.stars)
                             : item.product.category}
@@ -462,7 +462,7 @@ export function CommandPalette({
                     ) : item.kind === "dispatch" ? (
                       <>
                         <div className="min-w-0 flex-1 space-y-0.5">
-                          <div className="flex items-center gap-2 font-mono-tech text-[10px] text-white/42">
+                          <div className="flex items-center gap-2 font-mono-tech text-[10px] text-white/62">
                             <MessageSquare className="h-2.5 w-2.5 shrink-0" />
                             <span>@{item.dispatch.builderHandle}</span>
                             <span>·</span>
@@ -476,7 +476,7 @@ export function CommandPalette({
                             {item.dispatch.summary}
                           </p>
                         </div>
-                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/30" />
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-white/58" />
                       </>
                     ) : item.kind === "builder" ? (
                       <>
@@ -490,12 +490,12 @@ export function CommandPalette({
                             <span className="text-sm text-white/90">
                               {item.builder.name}
                             </span>
-                            <span className="ml-2 font-mono-tech text-[11px] text-white/38">
+                            <span className="ml-2 font-mono-tech text-[11px] text-white/62">
                               @{item.builder.handle}
                             </span>
                           </div>
                         </div>
-                        <span className="font-mono-tech shrink-0 text-[11px] text-white/38">
+                        <span className="font-mono-tech shrink-0 text-[11px] text-white/62">
                           {item.builder.productSlugs.length} works
                         </span>
                       </>
@@ -505,11 +505,11 @@ export function CommandPalette({
                           <span className="text-sm text-white/90">
                             {item.label}
                           </span>
-                          <span className="ml-2.5 text-xs text-white/40">
+                          <span className="ml-2.5 text-xs text-white/62">
                             {item.hint}
                           </span>
                         </div>
-                        <kbd className="font-mono-tech shrink-0 border border-white/[0.12] px-1.5 py-0.5 text-[10px] text-white/40">
+                        <kbd className="font-mono-tech shrink-0 border border-white/[0.12] px-1.5 py-0.5 text-[10px] text-white/62">
                           {item.shortcut}
                         </kbd>
                       </>
@@ -522,7 +522,7 @@ export function CommandPalette({
         </div>
 
         {/* Footer keyboard hints */}
-        <div className="hidden sm:flex items-center justify-between border-t border-white/[0.08] px-4 py-2 font-mono-tech text-[10px] text-white/32">
+        <div className="hidden sm:flex items-center justify-between border-t border-white/[0.08] px-4 py-2 font-mono-tech text-[10px] text-white/58">
           <span>↑↓ navigate · ↵ open · by: cat: status: lang: has:video</span>
           <span>? shortcuts · ⌘K anywhere</span>
         </div>

@@ -764,7 +764,7 @@ export function ConstellationGraph({
       </div>
 
       {/* Subtle legend top-left */}
-      <div className="pointer-events-none absolute top-3 left-3 hidden sm:flex items-center gap-4 border border-white/[0.1] bg-black/80 px-3 py-1.5 font-mono-tech text-[10px] text-white/50 backdrop-blur-md">
+      <div className="pointer-events-none absolute top-3 left-3 hidden sm:flex items-center gap-4 border border-white/[0.1] bg-black/80 px-3 py-1.5 font-mono-tech text-[10px] text-white/66 backdrop-blur-md">
         <span className="inline-flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full border border-white/60 bg-white/15" />
           Builder
@@ -777,7 +777,7 @@ export function ConstellationGraph({
           <span className="h-2 w-2 rounded-full bg-white/55" />
           Release
         </span>
-        <span className="text-white/30">· Drag to pan · Scroll to zoom</span>
+        <span className="text-white/58">· Drag to pan · Scroll to zoom</span>
       </div>
     </div>
   );

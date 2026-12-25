@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 import { MinimalSelect } from "./MinimalSelect";
 
 const meta: Meta<typeof MinimalSelect> = {
@@ -45,5 +46,16 @@ export const BuilderFilter: Story = {
         />
       </div>
     );
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const trigger = canvas.getByRole("button", { name: "Filter by builder" });
+    await expect(trigger).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(trigger);
+    await expect(trigger).toHaveAttribute("aria-expanded", "true");
+    const option = await canvas.findByRole("option", { name: /Dax Raad/i });
+    await userEvent.click(option);
+    await expect(trigger).toHaveTextContent("Dax Raad");
+    await expect(trigger).toHaveAttribute("aria-expanded", "false");
   },
 };

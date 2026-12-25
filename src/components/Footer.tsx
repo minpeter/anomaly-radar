@@ -9,7 +9,7 @@ export function Footer() {
               alt="Anomaly"
               className="h-6 w-auto opacity-75 select-none"
             />
-            <p className="max-w-md text-xs leading-relaxed text-white/45">
+            <p className="max-w-md text-xs leading-relaxed text-white/66">
               An independent field archive at{" "}
               <span className="font-mono-tech text-white/65">
                 anomaly.minpeter.com
@@ -24,7 +24,7 @@ export function Footer() {
               href="https://opencode.ai"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center gap-2.5 text-white/40 transition-colors hover:text-white/75"
+              className="group flex items-center gap-2.5 text-white/62 transition-colors hover:text-white/75"
             >
               <span className="anomaly-eyebrow text-[10px]">Creators of</span>
               <img
@@ -33,7 +33,7 @@ export function Footer() {
                 className="h-3.5 w-auto opacity-55 transition-opacity group-hover:opacity-95"
               />
             </a>
-            <div className="flex items-center gap-5 text-xs text-white/40">
+            <div className="flex items-center gap-5 text-xs text-white/62">
               <a
                 href="https://anoma.ly"
                 target="_blank"
@@ -63,13 +63,13 @@ export function Footer() {
         </div>
 
         {/* Unofficial / non-affiliation disclaimer */}
-        <div className="flex flex-col gap-2 border-t border-white/[0.08] pt-5 text-[11px] leading-relaxed text-white/34 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-2 border-t border-white/[0.08] pt-5 text-[11px] leading-relaxed text-white/58 md:flex-row md:items-center md:justify-between">
           <p className="max-w-3xl">
-            <span className="font-mono-tech uppercase tracking-[0.08em] text-white/50">
+            <span className="font-mono-tech uppercase tracking-[0.08em] text-white/66">
               Unofficial archive
             </span>{" "}
             —{" "}
-            <span className="font-mono-tech text-white/45">
+            <span className="font-mono-tech text-white/66">
               anomaly.minpeter.com
             </span>{" "}
             is an independent, personal project and is not affiliated with,
@@ -77,7 +77,7 @@ export function Footer() {
             All product names, logos, films, and trademarks belong to their
             respective owners.
           </p>
-          <span className="font-mono-tech shrink-0 text-[10px] text-white/28">
+          <span className="font-mono-tech shrink-0 text-[10px] text-white/58">
             Curated by minpeter
           </span>
         </div>

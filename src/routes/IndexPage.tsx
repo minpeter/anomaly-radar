@@ -450,7 +450,7 @@ export function IndexPage({
             href="https://opencode.ai"
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-3 text-white/40 transition-colors hover:text-white/75"
+            className="group inline-flex items-center gap-3 text-white/62 transition-colors hover:text-white/75"
           >
             <span className="anomaly-eyebrow text-[10px]">Creators of</span>
             <img
@@ -466,18 +466,18 @@ export function IndexPage({
           <h1 className="anomaly-display text-[clamp(2rem,4.6vw,4.1rem)] text-white">
             Looking for anomalies.
           </h1>
-          <div className="max-w-xs space-y-1.5 text-[13px] leading-relaxed text-white/48 md:text-right">
+          <div className="max-w-xs space-y-1.5 text-[13px] leading-relaxed text-white/66 md:text-right">
             <p>
               {dataset.stats.indexedProducts} products,{" "}
               {dataset.stats.buildersCount} builders, and{" "}
               {dataset.stats.videosCount} launch films tracked from @anomalyco.
             </p>
             {isLiveSynced && syncedAgo && (
-              <p className="inline-flex items-center gap-1.5 font-mono-tech text-[10px] tracking-[0.06em] text-white/45 md:justify-end">
+              <p className="inline-flex items-center gap-1.5 font-mono-tech text-[10px] tracking-[0.06em] text-white/66 md:justify-end">
                 <span className="h-1.5 w-1.5 rounded-full bg-white/75" />
                 <span>Live synced · {syncedAgo}</span>
                 {liveChangeCount > 0 && (
-                  <span className="text-white/35">
+                  <span className="text-white/58">
                     · {liveChangeCount} updated
                   </span>
                 )}
@@ -492,33 +492,33 @@ export function IndexPage({
         <div className="flex flex-wrap items-center justify-between gap-3 sm:gap-4">
           {/* Hairline search input with quick clear button */}
           <div className="relative flex-1 min-w-[200px] max-w-md border-b border-white/[0.18] focus-within:border-white/70 transition-colors">
-            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/35" />
+            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/58" />
             <input
               ref={searchInputRef}
               type="text"
               value={filters.q}
               onChange={(e) => setFilters({ q: e.target.value })}
               placeholder="Find a product, builder, or language..."
-              className="w-full bg-transparent py-1.5 pr-8 pl-6 text-[13px] text-white placeholder:text-white/32 focus-visible:outline-none"
+              className="w-full bg-transparent py-1.5 pr-8 pl-6 text-[13px] text-white placeholder:text-white/58 focus-visible:outline-none"
             />
             {filters.q ? (
               <button
                 type="button"
                 onClick={() => setFilters({ q: "" })}
                 aria-label="Clear search"
-                className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer p-1 text-white/40 transition-colors hover:text-white"
+                className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer p-1 text-white/62 transition-colors hover:text-white"
               >
                 <X className="h-3 w-3" />
               </button>
             ) : (
-              <span className="font-mono-tech pointer-events-none hidden sm:inline absolute top-1/2 right-0 -translate-y-1/2 text-[11px] text-white/28">
+              <span className="font-mono-tech pointer-events-none hidden sm:inline absolute top-1/2 right-0 -translate-y-1/2 text-[11px] text-white/58">
                 /
               </span>
             )}
           </div>
 
           {/* Quiet right controls */}
-          <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-[12px] text-white/50">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-5 text-[12px] text-white/66">
             <MinimalSelect
               ariaLabel="Filter by builder"
               value={filters.builder}
@@ -545,7 +545,7 @@ export function IndexPage({
               className={`cursor-pointer transition-colors ${
                 filters.videoOnly
                   ? "font-medium text-white"
-                  : "text-white/45 hover:text-white"
+                  : "text-white/66 hover:text-white"
               }`}
             >
               Films only
@@ -575,7 +575,7 @@ export function IndexPage({
                 className={`cursor-pointer transition-colors ${
                   filters.view === "grid"
                     ? "font-medium text-white"
-                    : "text-white/40 hover:text-white"
+                    : "text-white/62 hover:text-white"
                 }`}
               >
                 Ledger
@@ -586,7 +586,7 @@ export function IndexPage({
                 className={`cursor-pointer transition-colors ${
                   filters.view === "table"
                     ? "font-medium text-white"
-                    : "text-white/40 hover:text-white"
+                    : "text-white/62 hover:text-white"
                 }`}
               >
                 Table
@@ -597,7 +597,7 @@ export function IndexPage({
               <button
                 type="button"
                 onClick={resetAll}
-                className="cursor-pointer text-white/45 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white"
+                className="cursor-pointer text-white/66 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white"
               >
                 Reset
               </button>
@@ -613,11 +613,11 @@ export function IndexPage({
             className={`shrink-0 cursor-pointer py-0.5 transition-colors ${
               filters.cat === "all"
                 ? "font-medium text-white"
-                : "text-white/40 hover:text-white/80"
+                : "text-white/62 hover:text-white/80"
             }`}
           >
             All{" "}
-            <span className="font-mono-tech text-[10px] text-white/30">
+            <span className="font-mono-tech text-[10px] text-white/58">
               {dataset.products.length}
             </span>
           </button>
@@ -631,7 +631,7 @@ export function IndexPage({
             className={`shrink-0 cursor-pointer py-0.5 transition-colors ${
               filters.status === "new"
                 ? "font-medium text-white"
-                : "text-white/40 hover:text-white/80"
+                : "text-white/62 hover:text-white/80"
             }`}
           >
             Dec &rsquo;26
@@ -646,7 +646,7 @@ export function IndexPage({
               className={`shrink-0 cursor-pointer py-0.5 transition-colors ${
                 filters.cat === cat
                   ? "font-medium text-white"
-                  : "text-white/40 hover:text-white/80"
+                  : "text-white/62 hover:text-white/80"
               }`}
             >
               {cat}
@@ -661,7 +661,7 @@ export function IndexPage({
           <p className="text-base text-white/75">
             No products match that filter.
           </p>
-          <p className="mt-1 text-xs text-white/40">
+          <p className="mt-1 text-xs text-white/62">
             Try clearing search or switching builders.
           </p>
           <button
@@ -692,7 +692,7 @@ export function IndexPage({
                   <h2 className="anomaly-eyebrow text-white/75">
                     {group.label}
                   </h2>
-                  <p className="text-xs text-white/38">{group.note}</p>
+                  <p className="text-xs text-white/62">{group.note}</p>
                 </div>
 
                 <div>
@@ -727,7 +727,7 @@ export function IndexPage({
                               eager={group.id === "dec-2026" || rowIdx < 6}
                             />
                             {product.video && (
-                              <span className="font-mono-tech translate-y-[0.5px] text-[10px] tracking-[0.12em] uppercase text-white/32">
+                              <span className="font-mono-tech translate-y-[0.5px] text-[10px] tracking-[0.12em] uppercase text-white/58">
                                 Film
                               </span>
                             )}
@@ -745,15 +745,15 @@ export function IndexPage({
                             {!product.live?.isNewlyDiscovered &&
                               !product.live?.hasNewRelease &&
                               product.live?.recentlyPushed && (
-                                <span className="font-mono-tech text-[9px] tracking-[0.1em] uppercase text-white/42">
+                                <span className="font-mono-tech text-[9px] tracking-[0.1em] uppercase text-white/62">
                                   Pushed
                                 </span>
                               )}
                           </div>
-                          <p className="mt-2 line-clamp-2 sm:line-clamp-1 text-[13px] leading-snug text-white/48">
+                          <p className="mt-2 line-clamp-2 sm:line-clamp-1 text-[13px] leading-snug text-white/66">
                             {product.tagline}
                           </p>
-                          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[11px] text-white/32">
+                          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-[11px] text-white/58">
                             <span>
                               {leadBuilder ? leadBuilder.name : "Anomaly"}
                             </span>
@@ -768,13 +768,13 @@ export function IndexPage({
 
                         {/* Right column: stars + live star delta + compact mobile thumbnail preview */}
                         <div className="flex shrink-0 flex-col items-end gap-1.5 pt-[8px]">
-                          <div className="text-right font-mono-tech text-xs text-white/42">
+                          <div className="text-right font-mono-tech text-xs text-white/62">
                             {product.stars > 0 ? (
                               <span className={isActive ? "text-white/80" : ""}>
                                 {formatNumber(product.stars)}
                               </span>
                             ) : (
-                              <span className="text-white/25">—</span>
+                              <span className="text-white/58">—</span>
                             )}
                           </div>
                           {product.live && product.live.starDelta > 0 && (
@@ -871,10 +871,10 @@ export function IndexPage({
                       />
                     ) : (
                       <div className="flex h-full w-full flex-col items-center justify-center p-8 text-center">
-                        <span className="anomaly-display text-3xl text-white/22">
+                        <span className="anomaly-display text-3xl text-white/58">
                           {activeProduct.name}
                         </span>
-                        <span className="mt-2 font-mono-tech text-[10px] tracking-[0.12em] uppercase text-white/25">
+                        <span className="mt-2 font-mono-tech text-[10px] tracking-[0.12em] uppercase text-white/58">
                           {activeProduct.language} · {activeProduct.category}
                         </span>
                       </div>
@@ -892,7 +892,7 @@ export function IndexPage({
                             className={`inline-flex cursor-pointer items-center gap-1 px-2 py-0.5 uppercase tracking-[0.1em] transition-colors ${
                               playingInline
                                 ? "bg-white/[0.12] text-white"
-                                : "text-white/40 hover:text-white/80"
+                                : "text-white/62 hover:text-white/80"
                             }`}
                           >
                             <Play className="h-2.5 w-2.5 fill-current" />
@@ -913,7 +913,7 @@ export function IndexPage({
                               className={`cursor-pointer px-1.5 py-0.5 transition-colors ${
                                 selected
                                   ? "bg-white/[0.12] text-white"
-                                  : "text-white/35 hover:text-white/80"
+                                  : "text-white/58 hover:text-white/80"
                               }`}
                             >
                               {String(fIdx + 1).padStart(2, "0")}
@@ -922,7 +922,7 @@ export function IndexPage({
                         })}
                       </div>
                       {activeProduct.video && (
-                        <span className="hidden xl:inline text-white/25">
+                        <span className="hidden xl:inline text-white/58">
                           Space to play
                         </span>
                       )}
@@ -932,7 +932,7 @@ export function IndexPage({
 
                 {/* Plate metadata */}
                 <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-2 font-mono-tech text-[10px] tracking-[0.12em] uppercase text-white/38">
+                  <div className="flex items-center justify-between gap-2 font-mono-tech text-[10px] tracking-[0.12em] uppercase text-white/62">
                     <span>
                       {activeProduct.category} ·{" "}
                       {formatShortDate(activeProduct.pushedAt)}
@@ -981,7 +981,7 @@ export function IndexPage({
                           );
                         })}
                       </div>
-                      <div className="flex flex-wrap items-center gap-x-1 text-xs text-white/48">
+                      <div className="flex flex-wrap items-center gap-x-1 text-xs text-white/66">
                         {activeProduct.builders.slice(0, 2).map((b, i) => (
                           <span key={b.handle} className="inline-flex items-center">
                             <button
@@ -997,7 +997,7 @@ export function IndexPage({
                           </span>
                         ))}
                         {activeProduct.builders.length > 2 && (
-                          <span className="text-white/35">
+                          <span className="text-white/58">
                             and {activeProduct.builders.length - 2} more
                           </span>
                         )}
@@ -1020,7 +1020,7 @@ export function IndexPage({
                           href={activeProduct.homepage}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-white/55 transition-colors hover:text-white"
+                          className="text-white/66 transition-colors hover:text-white"
                         >
                           Website
                         </a>
@@ -1030,7 +1030,7 @@ export function IndexPage({
                           href={activeProduct.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-white/55 transition-colors hover:text-white"
+                          className="text-white/66 transition-colors hover:text-white"
                         >
                           Source
                         </a>
@@ -1039,7 +1039,7 @@ export function IndexPage({
                         <button
                           type="button"
                           onClick={() => setPlayingInline(true)}
-                          className="inline-flex cursor-pointer items-center gap-1 text-white/55 transition-colors hover:text-white"
+                          className="inline-flex cursor-pointer items-center gap-1 text-white/66 transition-colors hover:text-white"
                         >
                           <Play className="h-3 w-3" />
                           Watch film
@@ -1048,7 +1048,7 @@ export function IndexPage({
                     </div>
 
                     {activeIndex >= 0 && (
-                      <span className="hidden xl:inline font-mono-tech text-[10px] text-white/28">
+                      <span className="hidden xl:inline font-mono-tech text-[10px] text-white/58">
                         {String(activeIndex + 1).padStart(2, "0")} /{" "}
                         {String(flatOrder.length).padStart(2, "0")} · ↑↓
                       </span>
