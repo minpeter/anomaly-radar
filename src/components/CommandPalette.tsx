@@ -44,20 +44,11 @@ type ResultItem =
       shortcut: string;
     };
 
-const ROUTES: Array<Extract<ResultItem, { kind: "route" }>> = [
-  { kind: "route", to: "/", label: "Index", hint: "All releases & sticky cinema plate", shortcut: "g i" },
-  { kind: "route", to: "/feed", label: "Field log", hint: "170 release dispatches from X", shortcut: "g f" },
-  { kind: "route", to: "/team", label: "Builders", hint: "19 founders, engineers & designers", shortcut: "g t" },
-  { kind: "route", to: "/media", label: "Films & stills", hint: "Launch films, stills & marks", shortcut: "g m" },
-  { kind: "route", to: "/stack", label: "The Anomaly stack", hint: "Blood → Rune → OpenTUI → OpenCode", shortcut: "g s" },
-  { kind: "route", to: "/graph", label: "Constellation graph", hint: "Interactive builder × project map", shortcut: "g g" },
-];
-
 const FACET_SUGGESTIONS = [
   "by:thdxr",
   "cat:flagship",
   "status:shipped",
-  "lang:rust",
+  "lang:blood",
   "has:video",
 ];
 
@@ -94,6 +85,18 @@ export function CommandPalette({
   const humanBuilders = useMemo(
     () => dataset.builders.filter((b) => !b.isOrg),
     [dataset.builders],
+  );
+
+  const routes = useMemo<Array<Extract<ResultItem, { kind: "route" }>>>(
+    () => [
+      { kind: "route", to: "/", label: "Index", hint: `${dataset.stats.indexedProducts} releases & sticky cinema plate`, shortcut: "g i" },
+      { kind: "route", to: "/feed", label: "Field log", hint: `${dataset.stats.dispatchesCount} release dispatches from X`, shortcut: "g f" },
+      { kind: "route", to: "/team", label: "Builders", hint: `${humanBuilders.length} founders, engineers & designers`, shortcut: "g t" },
+      { kind: "route", to: "/media", label: "Films & stills", hint: `${dataset.stats.videosCount} launch films, stills & marks`, shortcut: "g m" },
+      { kind: "route", to: "/stack", label: "The Anomaly stack", hint: "Blood → Rune → OpenTUI → OpenCode", shortcut: "g s" },
+      { kind: "route", to: "/graph", label: "Constellation graph", hint: "Interactive builder × project map", shortcut: "g g" },
+    ],
+    [dataset.stats.dispatchesCount, dataset.stats.indexedProducts, dataset.stats.videosCount, humanBuilders.length],
   );
 
   const parsed = useMemo(() => parseSearchFacets(query), [query]);
@@ -165,7 +168,7 @@ export function CommandPalette({
 
     for (const p of matchedProducts) out.push({ kind: "product", product: p });
 
-    // 3. Field Dispatches (170 full-text search!)
+    // 3. Field Dispatches (full-text search)
     if (hasQuery && (parsed.text.length >= 2 || parsed.by || parsed.hasVideo)) {
       const matchedDispatches = dataset.dispatches
         .filter((d) => matchesDispatchFacets(d, parsed))
@@ -199,12 +202,12 @@ export function CommandPalette({
     // 5. Routes
     if (!hasFacets) {
       const matchedRoutes = hasQuery
-        ? ROUTES.filter((r) =>
+        ? routes.filter((r) =>
             `${r.label} ${r.hint} ${r.shortcut}`
               .toLowerCase()
               .includes(parsed.text),
           )
-        : ROUTES;
+        : routes;
       for (const r of matchedRoutes) out.push(r);
     }
 
@@ -306,7 +309,7 @@ export function CommandPalette({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search releases, 170 dispatches, builders — or try by:thdxr cat:flagship status:shipped"
+            placeholder={`Search ${dataset.stats.indexedProducts} releases, ${dataset.stats.dispatchesCount} dispatches, builders — or try by:thdxr lang:blood`}
             className="w-full bg-transparent text-sm text-white placeholder:text-white/35 focus-visible:outline-none"
           />
           {query && (

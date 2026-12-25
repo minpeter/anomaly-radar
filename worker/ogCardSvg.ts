@@ -42,11 +42,10 @@ function formatRelease(tag: string | null | undefined): string | null {
   if (!tag) return null;
   const stripped = tag.replace(/-[0-9a-f]{7,40}$/i, "");
   if (/^ios-beta$/i.test(stripped)) return "iOS Beta";
-  if (stripped.includes("/")) {
-    const parts = stripped.split("/");
-    return parts[parts.length - 1];
-  }
-  return stripped.slice(0, 22);
+  const short = stripped.includes("/")
+    ? stripped.split("/")[stripped.split("/").length - 1]
+    : stripped;
+  return short.length > 16 ? `${short.slice(0, 15)}…` : short;
 }
 
 function formatStatus(status: WorkerCatalogProduct["status"]): string {
@@ -85,12 +84,12 @@ function wrapText(text: string, maxChars: number, maxLines: number): string[] {
     lines.push(current);
   }
 
-  // Add ellipsis if truncated
+  // Add ellipsis if truncated (strip dangling punctuation before ellipsis)
   const joined = lines.join(" ");
   if (joined.length < text.trim().length && lines.length > 0) {
-    const last = lines[lines.length - 1];
+    const last = lines[lines.length - 1].replace(/[\s,&·\-–—]+$/, "");
     lines[lines.length - 1] =
-      last.length > maxChars - 1 ? `${last.slice(0, maxChars - 2)}…` : `${last}…`;
+      last.length > maxChars - 1 ? `${last.slice(0, maxChars - 2).replace(/[\s,&·\-–—]+$/, "")}…` : `${last}…`;
   }
   return lines;
 }
@@ -172,30 +171,47 @@ export function renderProductOgSvg(input: ProductCardInput): string {
     }
   });
 
-  const rawHandlesText = shownBuilders.length
-    ? shownBuilders.map((b) => `@${b.handle}`).join(" · ")
-    : "@anomalyco";
-  const handlesText =
-    rawHandlesText.length > 42
-      ? `${rawHandlesText.slice(0, 41)}…`
-      : rawHandlesText;
-  const handleOffsetX = shownBuilders.length
-    ? 92 + shownBuilders.length * 32 + 12
-    : 72;
-
-  // Build right-side metrics blocks
+  // Build right-side metrics blocks with dynamic column widths to prevent overlap
   const metrics: Array<{ label: string; value: string }> = [];
   if (stars > 0) metrics.push({ label: "STARS", value: formatStars(stars) });
   if (release) metrics.push({ label: "RELEASE", value: release });
   metrics.push({ label: "LANG", value: product.language });
 
-  const metricSvg = metrics
-    .map((m, idx) => {
-      const rightX = 1128 - (metrics.length - 1 - idx) * 164;
-      return `
-      <text x="${rightX}" y="458" text-anchor="end" fill="#ffffff" fill-opacity="0.38" font-family="${MONO_FONT}" font-size="11" letter-spacing="1.6">${escapeXml(m.label)}</text>
-      <text x="${rightX}" y="486" text-anchor="end" fill="#fafafa" font-family="${MONO_FONT}" font-size="22" font-weight="700">${escapeXml(m.value)}</text>`;
-    })
+  const metricPositions: Array<{ label: string; value: string; rightX: number; width: number }> = [];
+  let cursorRight = 1128;
+  for (let i = metrics.length - 1; i >= 0; i--) {
+    const m = metrics[i];
+    const estWidth = Math.max(m.value.length * 14, m.label.length * 9, 64);
+    metricPositions.unshift({ ...m, rightX: cursorRight, width: estWidth });
+    cursorRight -= estWidth + 36;
+  }
+
+  const handleOffsetX = shownBuilders.length
+    ? 92 + shownBuilders.length * 32 + 12
+    : 72;
+
+  const metricsLeftEdge =
+    metricPositions.length > 0
+      ? metricPositions[0].rightX - metricPositions[0].width
+      : 1128;
+  const maxHandleChars = Math.max(
+    14,
+    Math.min(42, Math.floor((metricsLeftEdge - handleOffsetX - 28) / 9.2)),
+  );
+  const rawHandlesText = shownBuilders.length
+    ? shownBuilders.map((b) => `@${b.handle}`).join(" · ")
+    : "@anomalyco";
+  const handlesText =
+    rawHandlesText.length > maxHandleChars
+      ? `${rawHandlesText.slice(0, maxHandleChars - 1).replace(/[\s·]+$/, "")}…`
+      : rawHandlesText;
+
+  const metricSvg = metricPositions
+    .map(
+      (m) => `
+      <text x="${m.rightX}" y="458" text-anchor="end" fill="#ffffff" fill-opacity="0.38" font-family="${MONO_FONT}" font-size="11" letter-spacing="1.6">${escapeXml(m.label)}</text>
+      <text x="${m.rightX}" y="486" text-anchor="end" fill="#fafafa" font-family="${MONO_FONT}" font-size="22" font-weight="700">${escapeXml(m.value)}</text>`,
+    )
     .join("");
 
   const inner = `
@@ -236,8 +252,13 @@ export function renderBuilderOgSvg(input: BuilderCardInput): string {
     builder.bio && builder.bio.trim().toLowerCase() !== builder.role.trim().toLowerCase()
       ? builder.bio
       : "";
+  const roleLine = wrapText(builder.role, 58, 1)[0] || builder.role;
   const bioLines = distinctBio ? wrapText(distinctBio, 46, 3) : [];
-  const worksLine = productNames.slice(0, 5).join("  ·  ");
+  const rawWorksLine = productNames.slice(0, 5).join("  ·  ");
+  const worksLine =
+    rawWorksLine.length > 86
+      ? `${rawWorksLine.slice(0, 85).replace(/[\s·]+$/, "")}…`
+      : rawWorksLine;
 
   const avatarSvg = avatarDataUri
     ? `
@@ -251,7 +272,7 @@ export function renderBuilderOgSvg(input: BuilderCardInput): string {
   const inner = `
   <text x="72" y="142" fill="#ffffff" fill-opacity="0.55" font-family="${MONO_FONT}" font-size="14" letter-spacing="2">BUILDER PROFILE · @${escapeXml(builder.handle.toUpperCase())}</text>
   <text x="72" y="220" fill="#fafafa" font-family="${SANS_FONT}" font-size="66" font-weight="700" letter-spacing="-1.8">${escapeXml(builder.name)}</text>
-  <text x="72" y="264" fill="#ffffff" fill-opacity="0.62" font-family="${MONO_FONT}" font-size="17">${escapeXml(builder.role.slice(0, 58))}</text>
+  <text x="72" y="264" fill="#ffffff" fill-opacity="0.62" font-family="${MONO_FONT}" font-size="17">${escapeXml(roleLine)}</text>
   ${bioLines
     .map(
       (line, i) =>

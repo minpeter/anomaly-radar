@@ -51,6 +51,10 @@ const RELEASE_WATCH_REPOS: Array<{ owner: string; repo: string }> = [
   { owner: "anomalyco", repo: "tear" },
   { owner: "anomalyco", repo: "psychoscript" },
   { owner: "anomalyco", repo: "openmono" },
+  { owner: "anomalyco", repo: "crypt" },
+  { owner: "anomalyco", repo: "isocast" },
+  { owner: "anomalyco", repo: "thorn" },
+  { owner: "anomalyco", repo: "browse" },
   { owner: "anomalyco", repo: "models.dev" },
   { owner: "anomalyco", repo: "openauth" },
   { owner: "sst", repo: "sst" },
@@ -65,7 +69,7 @@ const BUILDER_WATCH_LOGINS = [
   "Hona",
 ];
 
-const X_WATCH_HANDLES = ["anomalyco", "opencode"];
+const X_WATCH_HANDLES = ["anomalyco", "opencode", "blood_lang"];
 
 const KNOWN_SLUGS = new Set(
   workerCatalog.products.map((p) => p.slug.toLowerCase()),

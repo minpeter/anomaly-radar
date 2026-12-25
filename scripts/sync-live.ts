@@ -122,7 +122,7 @@ async function main() {
       updatedProducts++;
     }
 
-    // Fetch latest release tags for top active repos (respecting rate limit)
+    // Fetch latest release tags for active repos (respecting rate limit)
     const releaseTargets = [
       ["anomalyco", "opencode"],
       ["anomalyco", "rune"],
@@ -134,6 +134,18 @@ async function main() {
       ["anomalyco", "tear"],
       ["anomalyco", "psychoscript"],
       ["anomalyco", "openmono"],
+      ["anomalyco", "crypt"],
+      ["anomalyco", "isocast"],
+      ["anomalyco", "thorn"],
+      ["anomalyco", "thermite"],
+      ["anomalyco", "browse"],
+      ["anomalyco", "opencode-mobile"],
+      ["anomalyco", "spaceman"],
+      ["anomalyco", "nightmail"],
+      ["anomalyco", "strobe"],
+      ["anomalyco", "casket"],
+      ["anomalyco", "opentunnel"],
+      ["anomalyco", "openauth"],
       ["sst", "sst"],
     ];
 

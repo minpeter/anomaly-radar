@@ -1,0 +1,610 @@
+{
+  "metadata": {
+    "source": "X (Twitter) via Aside Browser (personal profiles) + api.fxtwitter.com primary-source verification",
+    "collectedAt": "2026-12-25",
+    "note": "Verified Dec 20-25, 2026 Anomaly, OpenCode, Blood launch week & builder dispatches (every status URL verified HTTP 200)"
+  },
+  "accounts": [
+    {
+      "handle": "@anomalyco",
+      "realName": "Anomaly",
+      "followerCount": 32201,
+      "bio": "Makers of http://opencode.ai http://anoma.ly/hex http://opentui.com",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Posted a 22-second Silicon Valley–themed promotional video clip celebrating Blood's viral launch week (49.8k+ views).",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/anomalyco/status/2136278030599282801",
+          "externalLinks": [],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Officially amplified Kit Langton's Blood public launch film ('BLOOD', 1.64M+ views) as Blood surged past 10.7k GitHub stars in 72 hours.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/anomalyco/status/2135558064417730569",
+          "externalLinks": ["https://blood-lang.org", "https://github.com/anomalyco/blood"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Hex Annotate",
+          "summary": "Officially announced the interactive Hex Annotate microsite (anoma.ly/hex/annotate/) — draw on screen while talking to send marked contact sheets and transcripts straight into OpenCode, Claude Code, Codex, or Pi ('we shipped this 3 weeks ago and forgot to post it').",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/anomalyco/status/2135216913902919959",
+          "externalLinks": ["https://anoma.ly/hex/annotate/"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Dropped the 20.6s 3D VFX 'tomorrow' countdown teaser film ahead of Blood's public launch — produced using OpenCode + image gen + Baku + Blender + Bloodshot.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/anomalyco/status/2135188979251351613",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@opencode",
+      "realName": "OpenCode",
+      "followerCount": 261872,
+      "bio": "The open source coding agent",
+      "website": "https://opencode.ai",
+      "posts": [
+        {
+          "productName": "OpenCode",
+          "summary": "Hy4.1 flash is now available free inside OpenCode (200k+ views).",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/opencode/status/2136115095973532103",
+          "externalLinks": ["https://opencode.ai"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode Console & Go",
+          "summary": "SubQ Savant 1.4 and 1.5 launched in OpenCode Go after 106T tokens and 144.7K users during the promotional period.",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/opencode/status/2135888736705753373",
+          "externalLinks": ["https://opencode.ai/console/go"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "OpenCode Code Mode",
+          "summary": "Published the Code Mode engineering deep-dive (anoma.ly/notes/codemode) ahead of flipping Code Mode to OpenCode's default — agents run durable JavaScript via in-process PsychoScript with BM25 lazy tool search (~15% fewer steps, ~18% fewer tokens on DeepSWE).",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/opencode/status/2135839794999496852",
+          "externalLinks": ["https://anoma.ly/notes/codemode"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "OpenCode Console & Go",
+          "summary": "Kimi K3.2 Flash launched in OpenCode Go subscriptions (224k+ views).",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/opencode/status/2135397222821073210",
+          "externalLinks": ["https://opencode.ai/console/go"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode",
+          "summary": "Claude Opus 5.6 and Sonnet 5.6 went live in OpenCode alongside v2.6.7 (Persistent mode on Responses API, Markdown/JSON session export, inline HTML previews, screen-reader mode).",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/opencode/status/2135112670953255207",
+          "externalLinks": ["https://opencode.ai/changelog/v2.6.7"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@blood_lang",
+      "realName": "BLOOD",
+      "followerCount": 14243,
+      "bio": "I'm a programming language.",
+      "website": "https://blood-lang.org",
+      "posts": []
+    },
+    {
+      "handle": "@thdxr",
+      "realName": "Dax Raad",
+      "followerCount": 208433,
+      "bio": "building @opencode at @anomalyco\nnot the ceo",
+      "website": "https://thdxr.com",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Teased Anomaly's internal wave of upcoming Blood projects ('we had so many blood related projects in the works and you guys took all the names').",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/thdxr/status/2136285181896175848",
+          "externalLinks": [],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Announced Windows CI builds for Blood are fixed and publicly available alongside Blood v0.0.21–v0.0.23.",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/thdxr/status/2136246417039769903",
+          "externalLinks": ["https://github.com/anomalyco/blood/releases"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Highlighted native Blood UI apps ('whatever you think about it when have you seen UIs like this? this was possible all along') and noted how deeply agents excel at writing Blood.",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/thdxr/status/2135934058488070269",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode Code Mode",
+          "summary": "Credited James Long (@jlongster) and Aiden Cline (@rekram11) for making Code Mode in OpenCode ready to become the default execution path.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/thdxr/status/2135847572350648739",
+          "externalLinks": ["https://anoma.ly/notes/codemode"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Teased upcoming full production products rewritten in Blood ('we haven't dropped the blood benchmarks that actually matter: actual products written in it... soon') and compared Blood vs Rattle.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/thdxr/status/2135619529216868680",
+          "externalLinks": ["https://github.com/anomalyco/blood-benchmarks"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Teased building a Blood-native GitHub replacement if Blood reaches critical mass ('if a significant portion of software is written in blood we will do a github replacement').",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/thdxr/status/2135495249908977775",
+          "externalLinks": [],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Committed Anomaly's full product roadmap to Blood: 'everything we are building, CLIs, services, video games, media production tools, cross platform UI apps will now be written in blood.'",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/thdxr/status/2135473786283495887",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode Data",
+          "summary": "Shared OpenCode's daily token volume surging past 62T tokens/day (peaking at 64T on Dec 21) on a lean GPU footprint powered by Anomaly's inference team.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/thdxr/status/2135251188841173305",
+          "externalLinks": ["https://opencode.ai/data"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "OpenCode",
+          "summary": "Shared Anomaly's internal weekly model usage chart after their first full week running GPT-6.3 Astra alongside shrinking Claude share.",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/thdxr/status/2135135832898228728",
+          "externalLinks": [],
+          "mediaType": "image"
+        }
+      ]
+    },
+    {
+      "handle": "@jayair",
+      "realName": "Jay V",
+      "followerCount": 28236,
+      "bio": "CEO @anomalyco @opencode",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Described Blood's viral launch week as 'a four-minute mile moment for software' and 'a new chapter in Anomaly's history' after crossing 10k+ GitHub stars and #1 on Hacker News.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/jayair/status/2135792848884601237",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Broke down why launching an agent-first programming language required shipping the language, benchmarks, real app rewrites (OpenCode), launch film, and interactive website together.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/jayair/status/2135510630803104001",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "OpenCode Console & Go",
+          "summary": "Published a candid breakdown of coding-agent economics explaining why OpenCode pairs a generous free tier with the subsidized $10/mo OpenCode Go subscription.",
+          "date": "2026-12-20",
+          "tweetUrl": "https://x.com/jayair/status/2134774294819287449",
+          "externalLinks": ["https://opencode.ai/console/go"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@fanjie",
+      "realName": "Frank Wang",
+      "followerCount": 17493,
+      "bio": "@opencode | @anomalyco",
+      "posts": []
+    },
+    {
+      "handle": "@adamdotdev",
+      "realName": "Adam Elmore",
+      "followerCount": 45475,
+      "bio": "@opencode at @anomalyco",
+      "website": "https://adam.dev",
+      "posts": []
+    },
+    {
+      "handle": "@iamdavidhill",
+      "realName": "David Hill",
+      "followerCount": 25260,
+      "bio": "Head of Design @opencode and @anomalyco • Previously @terminaldotshop and @laravel",
+      "posts": []
+    },
+    {
+      "handle": "@kitlangton",
+      "realName": "Kit Langton",
+      "followerCount": 44955,
+      "bio": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍",
+      "posts": [
+        {
+          "productName": "Blood Watch",
+          "summary": "Blood Watch (blood-watch.kit-langton.workers.dev) crossed 52.4M deduplicated lines of Blood across 1,631 public GitHub repos and 1,051 accounts just 72 hours after launch — built 100% in Blood with zero-import WASM.",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/kitlangton/status/2136374083315269708",
+          "externalLinks": ["https://blood-watch.kit-langton.workers.dev", "https://github.com/anomalyco/blood-watch"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Reflected on Blood's design philosophy: 'runtime performance or binary size wasn't even the original goal. It just kind of happened along the way' alongside his Dec 25 YouTube Blood deep-dive.",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/kitlangton/status/2136266660621565969",
+          "externalLinks": ["https://youtu.be/BBFHAtO5sQE"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood Watch",
+          "summary": "Launched Blood Watch (anomalyco/blood-watch) tracking every public Blood repo on GitHub hourly ('not bad for a day's work. let's have a billion by end of week, k?').",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/kitlangton/status/2135984475016515775",
+          "externalLinks": ["https://blood-watch.kit-langton.workers.dev"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Hex",
+          "summary": "Shared a preview screenshot teasing 'Blood Hex' — rewriting Hex dictation natively in Blood (1,068+ likes).",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/kitlangton/status/2135955888490074367",
+          "externalLinks": ["https://anoma.ly/hex"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Explained why AI agents pick up Blood instantly with zero prior training: 'I also have a boat load of evals, and the parser religiously follows Postel's law.'",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/kitlangton/status/2135583644366651520",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "PUBLIC LAUNCH: Kit Langton unveiled the Blood programming language (v0.0.19) with a 3m44s launch film (1.64M+ views, 13.8k+ likes), blood-lang.org, anomalyco/blood (10.7k+ stars in 72h), anomalyco/blood-benchmarks, and @blood_lang.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/kitlangton/status/2135472599459320165",
+          "externalLinks": ["https://blood-lang.org", "https://github.com/anomalyco/blood"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Dropped a 4K CGI teaser rendered and scored entirely in Blood ('rendered with blood. scored with blood. blood is fun.').",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/kitlangton/status/2134888248149455314",
+          "externalLinks": [],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@ryanvogel",
+      "realName": "Ryan Vogel",
+      "followerCount": 30294,
+      "bio": "@anomalyco\n\nhttps://www.youtube.com/@vogeldev",
+      "website": "https://vogel.dev",
+      "posts": [
+        {
+          "productName": "Bloodshot",
+          "summary": "Demoed his upcoming standalone VFX, camera-tracking, and environment-mapping app integrating natively with Bloodshot ('i cannot wait to drop this').",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/ryanvogel/status/2135868237598671325",
+          "externalLinks": [],
+          "mediaType": "video"
+        },
+        {
+          "productName": "BLOOM",
+          "summary": "Launched BLOOM — DOOM's shareware episode rewritten from scratch in a single 2,359-line Blood file compiling to 34 KB WebAssembly (16.7 KB Brotli), playable directly inside an X post at bloom.vogel.dev.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/ryanvogel/status/2135532155027763220",
+          "externalLinks": ["https://bloom.vogel.dev", "https://github.com/R44VC0RP/bloom"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Bloodshot",
+          "summary": "Published the viral VFX reveal & breakdown ('a little look inside our cutting edge AI lab at anomaly', 270k+ views) showing Hollywood-grade 3D CGI composited with Bloodshot + Baku + Blender instead of video diffusion models.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/ryanvogel/status/2135377512997822832",
+          "externalLinks": [],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Hex",
+          "summary": "Previewed expanded features and layout designs for the Hex iOS and Android keyboard.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/ryanvogel/status/2135388541005746604",
+          "externalLinks": ["https://anoma.ly/hex"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Bloodshot",
+          "summary": "First public 4K VFX demos of Bloodshot ('meet my little bloodshot' & 'you are going to see some super crazy hollywood level VFX soon').",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/ryanvogel/status/2135357713450414155",
+          "externalLinks": [],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@kmdrfx",
+      "realName": "Sebastian Herrlinger",
+      "followerCount": 9323,
+      "bio": "opentui/opencode @anomalyco\n\nStaff Software Chef, Father, husband",
+      "posts": [
+        {
+          "productName": "Baku",
+          "summary": "Christmas VFX demo: 'Ho ho ho! Baku has bloody snow. Merry Christmas' alongside landing GPU garment simulation (ba-cloth-gpu) and Blood rig/animation bindings in Baku.",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/kmdrfx/status/2136273434988478691",
+          "externalLinks": ["https://anoma.ly/baku"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "Darkline",
+          "summary": "Recapped Darkline's massive v1.3–v1.5 release sprint (now v1.5.17): sandboxed local plugin.toml plugins, handwritten & offline PAdES digital signatures, cross-PDF clipboard, 3.7x faster vector rendering, >64 MiB mmap, and daily iOS TestFlight betas.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/kmdrfx/status/2135348792106909804",
+          "externalLinks": ["https://anoma.ly/darkline", "https://github.com/anomalyco/darkline/releases/tag/v1.5.17"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@jlongster",
+      "realName": "James Long",
+      "followerCount": 34371,
+      "bio": "work at @opencode. prev @stripe, maker of @actualbudget, @mozilla. also started prettier.",
+      "posts": [
+        {
+          "productName": "OpenCode Code Mode",
+          "summary": "Highlighted OpenCode's Code Mode deep-dive (anoma.ly/notes/codemode) powered by Psychoscript ahead of flipping Code Mode on by default.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/jlongster/status/2135841977052623338",
+          "externalLinks": ["https://anoma.ly/notes/codemode"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Pre-launch endorsement of Blood: 'you're gonna see things Blood does that are hard to believe. I've had to pull things apart to make sure it wasn't cheating.'",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/jlongster/status/2135197948443242909",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "SUNSTRING",
+          "summary": "Teased SUNSTRING: The Held Hour (jlongster/sunstring) — a native 120 FPS first-person magical archery game + 50-module 3D editor & rigging studio written in Blood 0.0.21 + pure Metal 3.2.",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/jlongster/status/2135101506957570531",
+          "externalLinks": ["https://github.com/jlongster/sunstring"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@LukeParkerDev",
+      "realName": "Luke Parker",
+      "followerCount": 11353,
+      "bio": "OpenCode by Anomaly",
+      "posts": [
+        {
+          "productName": "Rune",
+          "summary": "Shared shipped accessibility (a11y) improvements in Rune and OpenCode Desktop for real screen-reader users (NVDA / VoiceOver).",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2135341479774327131",
+          "externalLinks": ["https://github.com/anomalyco/rune"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "taskmgr-blood",
+          "summary": "Published 'yes, we will rewrite everything and it will be glorious' alongside demos of taskmgr-blood (native Windows 11 Task Manager replica in Blood pkg/ui launching 10x faster with zero GPU DLLs) and a cross-platform Minecraft visual modding tool.",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/LukeParkerDev/status/2134887636380901483",
+          "externalLinks": ["https://github.com/Hona/taskmgr-blood"],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@adamhearn",
+      "realName": "Adam Hearn",
+      "followerCount": 2243,
+      "bio": "member of the blood staff @anomalyco",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Encouraged builders hitting Rust iteration/CI bottlenecks to try Blood: 'just ask your agent rewrite this in blood and you'll get profound results.'",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/adamhearn/status/2135526142409130475",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Blood Duo",
+          "summary": "Launched Blood Duo (ds.hearn.ai) — a clean-room Nintendo DS emulator written from scratch in Blood compiling to 216 KB zero-import WebAssembly inside a live WebGL2 3D ruby glass shell with 6 bundled games.",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/adamhearn/status/2135520547253747749",
+          "externalLinks": ["https://ds.hearn.ai/"],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Reflected on sprinting to Blood's public launch ('racing to get blood ready for public release has been the most fun i've ever had at work') after stress-testing Blood's scheduler and portability across devices.",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/adamhearn/status/2134904329954025794",
+          "externalLinks": [],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@Gsimone",
+      "realName": "gsimone",
+      "followerCount": 8839,
+      "bio": "Product Eng",
+      "posts": [
+        {
+          "productName": "Bloodshot",
+          "summary": "Published a behind-the-scenes breakdown video of Anomaly's 'tomorrow' Blood launch teaser: 'Opencode + image gen + baku + blender + bloodshot. You thought it was a video model? :P'",
+          "date": "2026-12-22",
+          "tweetUrl": "https://x.com/Gsimone/status/2135322282876662228",
+          "externalLinks": [],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@brendonovich",
+      "realName": "Brendan Allan",
+      "bio": "lead junior engineer @anomalyco",
+      "posts": [
+        {
+          "productName": "Rune",
+          "summary": "Demoed OpenCode Web rendering on <canvas> via Rune without sacrificing accessibility: Rune renders invisible synchronized DOM nodes for screen readers and keeps focus synced with the browser.",
+          "date": "2026-12-21",
+          "tweetUrl": "https://x.com/brendonovich/status/2134849762327429337",
+          "externalLinks": [],
+          "mediaType": "video"
+        }
+      ]
+    },
+    {
+      "handle": "@rekram11",
+      "realName": "Aiden Cline",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Celebrated Blood's public launch after shipping 394 commits across blood, opencode, and models.dev during launch week.",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/rekram11/status/2135566953217466855",
+          "externalLinks": [],
+          "mediaType": "image"
+        }
+      ]
+    },
+    {
+      "handle": "@nexxeln",
+      "realName": "Shoubhit Dash",
+      "posts": [
+        {
+          "productName": "btorrent",
+          "summary": "Launched btorrent — a full 156k-LOC rewrite of libtorrent in pure Blood shipped inside Torrential v0.9.0, cutting peak download RAM from 362 MB to 30 MB and app binary size from 34 MB to 12.5 MB.",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/nexxeln/status/2136012481235755095",
+          "externalLinks": ["https://github.com/nexxeln/btorrent", "https://github.com/nexxeln/torrential"],
+          "mediaType": "video"
+        },
+        {
+          "productName": "btorrent",
+          "summary": "Shared that rewriting btorrent + Torrential (~260k lines of Blood) ran in a single 46-agent swarm (~14h for libtorrent, ~30h for the rest, 6.6B tokens).",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/nexxeln/status/2136024586026356825",
+          "externalLinks": ["https://github.com/nexxeln/btorrent"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@alan__rice",
+      "realName": "Alan Rice",
+      "followerCount": 1500,
+      "bio": "software and counter-intelligence @opencode @anomalyco",
+      "posts": [
+        {
+          "productName": "Blood",
+          "summary": "Amplified Kit Langton's Dec 25 Blood deep-dive interview ('kit speaks, i listen').",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/alan__rice/status/2136262238105481333",
+          "externalLinks": ["https://youtu.be/BBFHAtO5sQE"],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@vimtor",
+      "realName": "Victor",
+      "followerCount": 3048,
+      "bio": "building @opencode @anomalyco",
+      "posts": [
+        {
+          "productName": "OpenCode",
+          "summary": "Demoed an interactive OpenCode UI iteration speedrun built live in response to design feedback with @ryanvogel and @rekram11.",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/vimtor/status/2136425741365715179",
+          "externalLinks": [],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Praised Blood's scope during launch week: '@blood_lang is not a systems language — it's an everything language.'",
+          "date": "2026-12-25",
+          "tweetUrl": "https://x.com/vimtor/status/2136424428196258254",
+          "externalLinks": ["https://blood-lang.org"],
+          "mediaType": "none"
+        },
+        {
+          "productName": "Anomaly",
+          "summary": "Shared a 16-image illustrated holiday card set from the @anomalyco team, quoted by CEO Jay V.",
+          "date": "2026-12-24",
+          "tweetUrl": "https://x.com/vimtor/status/2136157741387518133",
+          "externalLinks": [],
+          "mediaType": "image"
+        },
+        {
+          "productName": "Blood",
+          "summary": "Clarified during Blood launch discussions that Blood's compiler is self-hosted in Blood (GitHub currently labels it C only while Linguist support for .blood is pending).",
+          "date": "2026-12-23",
+          "tweetUrl": "https://x.com/vimtor/status/2135756233802191259",
+          "externalLinks": [],
+          "mediaType": "none"
+        }
+      ]
+    },
+    {
+      "handle": "@ludvigrask_",
+      "realName": "Ludvig Rask",
+      "followerCount": 3663,
+      "bio": "Design @opencode @anomalyco",
+      "posts": []
+    },
+    {
+      "handle": "@Tarquinen",
+      "realName": "Dan Smolsky",
+      "followerCount": 1632,
+      "bio": "Software Dev @opencode @anomalyco",
+      "posts": []
+    },
+    {
+      "handle": "@arvsrn",
+      "realName": "Aarav Sareen",
+      "followerCount": 4193,
+      "bio": "design engineer. building @runicdesign. prev @opencode",
+      "posts": []
+    }
+  ]
+}
