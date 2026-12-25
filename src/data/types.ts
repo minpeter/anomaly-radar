@@ -160,7 +160,7 @@ export interface BuilderProfile {
   followers: number | null;
   website: string | null;
   location: string | null;
-  xUrl: string;
+  xUrl: string | null;
   githubUrl: string | null;
   productSlugs: string[];
   postCount: number;

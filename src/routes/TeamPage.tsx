@@ -157,14 +157,20 @@ export function TeamPage({ dataset }: TeamPageProps) {
                       <h2 className="anomaly-heading truncate text-xl text-white">
                         {b.name}
                       </h2>
-                      <a
-                        href={b.xUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-mono-tech text-xs text-white/45 transition-colors hover:text-white"
-                      >
-                        @{b.handle}
-                      </a>
+                      {b.xUrl || b.githubUrl ? (
+                        <a
+                          href={b.xUrl || b.githubUrl || "#"}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-mono-tech text-xs text-white/45 transition-colors hover:text-white"
+                        >
+                          @{b.handle}
+                        </a>
+                      ) : (
+                        <span className="font-mono-tech text-xs text-white/45">
+                          @{b.handle}
+                        </span>
+                      )}
                     </div>
                   </div>
 
@@ -215,14 +221,16 @@ export function TeamPage({ dataset }: TeamPageProps) {
 
               <div className="mt-6 flex items-center justify-between border-t border-white/[0.06] pt-3.5 text-xs text-white/40">
                 <div className="flex items-center gap-4">
-                  <a
-                    href={b.xUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="transition-colors hover:text-white"
-                  >
-                    X
-                  </a>
+                  {b.xUrl && (
+                    <a
+                      href={b.xUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="transition-colors hover:text-white"
+                    >
+                      X
+                    </a>
+                  )}
                   {b.githubUrl && (
                     <a
                       href={b.githubUrl}
