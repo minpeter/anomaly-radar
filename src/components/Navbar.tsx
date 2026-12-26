@@ -103,17 +103,17 @@ export function Navbar({
                 className={`py-1 text-[13px] transition-colors ${
                   active
                     ? "font-medium text-white"
-                    : "text-white/42 hover:text-white/85"
+                    : "text-white/62 hover:text-white/85"
                 }`}
               >
                 <span>{item.label}</span>
                 {item.to === "/" && (
-                  <span className="font-mono-tech ml-1.5 text-[10px] text-white/30">
+                  <span className="font-mono-tech ml-1.5 text-[10px] text-white/58">
                     {totalProducts}
                   </span>
                 )}
                 {item.to === "/feed" && (
-                  <span className="font-mono-tech ml-1.5 text-[10px] text-white/30">
+                  <span className="font-mono-tech ml-1.5 text-[10px] text-white/58">
                     {totalDispatches}
                   </span>
                 )}
@@ -123,11 +123,11 @@ export function Navbar({
         </nav>
 
         {/* Right: Live sync indicator + Command Palette trigger + shortcuts + external link */}
-        <div className="flex items-center justify-end gap-3 sm:gap-4 text-[12px] text-white/45">
+        <div className="flex items-center justify-end gap-3 sm:gap-4 text-[12px] text-white/66">
           {isLiveSynced && syncedAgo && (
             <span
               title={`Live synced from GitHub/X (${syncedAgo})`}
-              className="hidden xl:inline-flex items-center gap-1.5 font-mono-tech text-[10px] text-white/42"
+              className="hidden xl:inline-flex items-center gap-1.5 font-mono-tech text-[10px] text-white/62"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-white/75" />
               Live · {syncedAgo}
@@ -138,11 +138,11 @@ export function Navbar({
             type="button"
             onClick={onOpenCommand}
             aria-label="Open command search (Command K)"
-            className="group inline-flex cursor-pointer items-center gap-2 border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 text-[11px] text-white/55 transition-colors hover:border-white/35 hover:bg-white/[0.06] hover:text-white"
+            className="group inline-flex cursor-pointer items-center gap-2 border border-white/[0.12] bg-white/[0.02] px-2.5 py-1 text-[11px] text-white/66 transition-colors hover:border-white/35 hover:bg-white/[0.06] hover:text-white"
           >
-            <Search className="h-3 w-3 text-white/45 transition-colors group-hover:text-white/80" />
+            <Search className="h-3 w-3 text-white/66 transition-colors group-hover:text-white/80" />
             <span className="hidden lg:inline">Jump</span>
-            <kbd className="font-mono-tech text-[10px] text-white/38 group-hover:text-white/70">
+            <kbd className="font-mono-tech text-[10px] text-white/62 group-hover:text-white/70">
               ⌘K
             </kbd>
           </button>
@@ -152,7 +152,7 @@ export function Navbar({
             onClick={onOpenShortcuts}
             aria-label="Keyboard shortcuts (?)"
             title="Keyboard shortcuts (?)"
-            className="hidden sm:inline-flex h-6 w-6 cursor-pointer items-center justify-center border border-white/[0.1] font-mono-tech text-[11px] text-white/40 transition-colors hover:border-white/35 hover:text-white"
+            className="hidden sm:inline-flex h-6 w-6 cursor-pointer items-center justify-center border border-white/[0.1] font-mono-tech text-[11px] text-white/62 transition-colors hover:border-white/35 hover:text-white"
           >
             ?
           </button>
@@ -183,7 +183,7 @@ export function Navbar({
               key={item.to}
               to={item.to}
               className={`relative shrink-0 py-2.5 text-[12px] transition-colors ${
-                active ? "font-medium text-white" : "text-white/42"
+                active ? "font-medium text-white" : "text-white/62"
               }`}
             >
               {item.label}

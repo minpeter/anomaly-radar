@@ -102,7 +102,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
           <h1 className="anomaly-display text-4xl sm:text-6xl text-white">
             The builders.
           </h1>
-          <div className="max-w-sm space-y-2 text-[13px] leading-relaxed text-white/48 md:text-right">
+          <div className="max-w-sm space-y-2 text-[13px] leading-relaxed text-white/66 md:text-right">
             <p>
               {humanBuilders.length} founders, engineers, and designers shipping
               across Anomaly. Select any name to filter the index to their work.
@@ -162,12 +162,12 @@ export function TeamPage({ dataset }: TeamPageProps) {
                           href={b.xUrl || b.githubUrl || "#"}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="font-mono-tech text-xs text-white/45 transition-colors hover:text-white"
+                          className="font-mono-tech text-xs text-white/66 transition-colors hover:text-white"
                         >
                           @{b.handle}
                         </a>
                       ) : (
-                        <span className="font-mono-tech text-xs text-white/45">
+                        <span className="font-mono-tech text-xs text-white/66">
                           @{b.handle}
                         </span>
                       )}
@@ -175,13 +175,13 @@ export function TeamPage({ dataset }: TeamPageProps) {
                   </div>
 
                   {b.followers && (
-                    <span className="font-mono-tech text-[11px] text-white/35">
+                    <span className="font-mono-tech text-[11px] text-white/58">
                       {formatNumber(b.followers)}
                     </span>
                   )}
                 </div>
 
-                <p className="text-xs text-white/55">{b.role}</p>
+                <p className="text-xs text-white/66">{b.role}</p>
                 {b.bio && b.bio.trim().toLowerCase() !== b.role.trim().toLowerCase() && (
                   <p className="text-sm leading-relaxed text-white/68">{b.bio}</p>
                 )}
@@ -210,7 +210,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                             search: { builder: b.handle },
                           })
                         }
-                        className="cursor-pointer font-mono-tech text-[11px] text-white/40 transition-colors hover:text-white"
+                        className="cursor-pointer font-mono-tech text-[11px] text-white/62 transition-colors hover:text-white"
                       >
                         +{b.productSlugs.length - 8} more
                       </button>
@@ -219,7 +219,7 @@ export function TeamPage({ dataset }: TeamPageProps) {
                 )}
               </div>
 
-              <div className="mt-6 flex items-center justify-between border-t border-white/[0.06] pt-3.5 text-xs text-white/40">
+              <div className="mt-6 flex items-center justify-between border-t border-white/[0.06] pt-3.5 text-xs text-white/62">
                 <div className="flex items-center gap-4">
                   {b.xUrl && (
                     <a

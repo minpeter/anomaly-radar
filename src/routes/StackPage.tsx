@@ -79,7 +79,7 @@ export function StackPage({ dataset }: StackPageProps) {
             <p className="font-mono-tech text-xs text-white/75">
               &ldquo;OpenTUI · Rune · Psychoscript · Blood&rdquo; — @jayair
             </p>
-            <p className="text-[13px] leading-relaxed text-white/48">
+            <p className="text-[13px] leading-relaxed text-white/66">
               Everything Anomaly ships connects into one vertical stack: from a
               zero-unsafe systems language and native renderer up to OpenCode
               and dozens of Electron-free desktop apps.
@@ -100,13 +100,13 @@ export function StackPage({ dataset }: StackPageProps) {
               className="grid grid-cols-1 gap-8 py-12 lg:grid-cols-[340px_1fr] lg:gap-14"
             >
               <div className="space-y-3 lg:sticky lg:top-[84px] lg:self-start">
-                <div className="anomaly-eyebrow text-white/40">
+                <div className="anomaly-eyebrow text-white/62">
                   Layer {layer.index}
                 </div>
                 <h2 className="anomaly-heading text-2xl sm:text-3xl text-white">
                   {layer.name}
                 </h2>
-                <p className="text-sm leading-relaxed text-white/52">
+                <p className="text-sm leading-relaxed text-white/66">
                   {layer.description}
                 </p>
               </div>
@@ -135,15 +135,15 @@ export function StackPage({ dataset }: StackPageProps) {
                             active={isActive}
                             eager
                           />
-                          <span className="font-mono-tech text-[10px] tracking-[0.06em] text-white/34">
+                          <span className="font-mono-tech text-[10px] tracking-[0.06em] text-white/58">
                             {p.language}
                           </span>
                         </div>
-                        <p className="mt-1.5 line-clamp-1 text-xs text-white/48">
+                        <p className="mt-1.5 line-clamp-1 text-xs text-white/66">
                           {p.tagline}
                         </p>
                       </div>
-                      <div className="shrink-0 pt-[3px] font-mono-tech text-xs text-white/40">
+                      <div className="shrink-0 pt-[3px] font-mono-tech text-xs text-white/62">
                         {p.stars > 0 ? formatNumber(p.stars) : "—"}
                       </div>
                     </button>

@@ -297,7 +297,7 @@ function RootShell() {
             <span className="mr-2 border border-white/30 px-1 py-0.5 text-white">
               g
             </span>
-            <span className="text-white/50">
+            <span className="text-white/66">
               i Index · f Feed · t Team · m Films · s Stack · g Graph
             </span>
           </div>

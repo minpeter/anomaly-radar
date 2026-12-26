@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo } from "react";
 import { useNavigate } from "@tanstack/react-router";
+import { useQueryStates } from "nuqs";
 import { ArrowUpRight, Search, X } from "lucide-react";
 import { ConstellationGraph } from "../components/ConstellationGraph";
 import { MinimalSelect } from "../components/MinimalSelect";
@@ -10,6 +11,7 @@ import {
   type GraphLayoutMode,
 } from "../lib/graphModel";
 import { useProductNav } from "../lib/productNavContext";
+import { graphParsers } from "../lib/urlState";
 
 interface GraphPageProps {
   dataset: AnomalyDataset;
@@ -19,13 +21,52 @@ export function GraphPage({ dataset }: GraphPageProps) {
   const navigate = useNavigate();
   const { openProduct } = useProductNav();
 
-  const [layoutMode, setLayoutMode] = useState<GraphLayoutMode>("constellation");
-  const [categoryFilter, setCategoryFilter] = useState<string>("all");
-  const [layerFilter, setLayerFilter] = useState<string>("all");
-  const [collabOnly, setCollabOnly] = useState(false);
-  const [showAllLabels, setShowAllLabels] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
-  const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
+  const [graphState, setGraphState] = useQueryStates(graphParsers, {
+    clearOnDefault: true,
+  });
+
+  const layoutMode: GraphLayoutMode = graphState.mode;
+  const categoryFilter = graphState.cat;
+  const layerFilter = graphState.layer;
+  const collabOnly = graphState.collab;
+  const showAllLabels = graphState.labels;
+  const searchQuery = graphState.q;
+  const selectedNodeId = graphState.node;
+
+  const setLayoutMode = useCallback(
+    (mode: GraphLayoutMode) => void setGraphState({ mode }),
+    [setGraphState],
+  );
+  const setCategoryFilter = useCallback(
+    (cat: string) => void setGraphState({ cat }),
+    [setGraphState],
+  );
+  const setLayerFilter = useCallback(
+    (layer: string) => void setGraphState({ layer }),
+    [setGraphState],
+  );
+  const setCollabOnly = useCallback(
+    (updater: boolean | ((prev: boolean) => boolean)) =>
+      void setGraphState((prev) => ({
+        collab: typeof updater === "function" ? updater(prev.collab) : updater,
+      })),
+    [setGraphState],
+  );
+  const setShowAllLabels = useCallback(
+    (updater: boolean | ((prev: boolean) => boolean)) =>
+      void setGraphState((prev) => ({
+        labels: typeof updater === "function" ? updater(prev.labels) : updater,
+      })),
+    [setGraphState],
+  );
+  const setSearchQuery = useCallback(
+    (q: string) => void setGraphState({ q }),
+    [setGraphState],
+  );
+  const setSelectedNodeId = useCallback(
+    (node: string | null) => void setGraphState({ node }),
+    [setGraphState],
+  );
 
   const graph = useMemo(() => buildConstellationGraph(dataset), [dataset]);
 
@@ -86,10 +127,14 @@ export function GraphPage({ dataset }: GraphPageProps) {
       : null;
 
   useEffect(() => {
-    if (selectedNodeId && !visibleNodeIds.has(selectedNodeId)) {
+    if (
+      graph.nodes.length > 0 &&
+      selectedNodeId &&
+      !visibleNodeIds.has(selectedNodeId)
+    ) {
       setSelectedNodeId(null);
     }
-  }, [selectedNodeId, visibleNodeIds]);
+  }, [graph.nodes.length, selectedNodeId, visibleNodeIds, setSelectedNodeId]);
 
   const selectedNode = useMemo(
     () =>
@@ -142,19 +187,19 @@ export function GraphPage({ dataset }: GraphPageProps) {
       <section className="border-b border-white/[0.12] pt-10 pb-6 sm:pt-12 sm:pb-7">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <div className="anomaly-eyebrow mb-2 text-white/40">
+            <div className="anomaly-eyebrow mb-2 text-white/62">
               Builder × Project Constellation
             </div>
             <h1 className="anomaly-display text-4xl text-white sm:text-6xl">
               Constellation.
             </h1>
           </div>
-          <div className="max-w-sm space-y-1.5 text-[13px] leading-relaxed text-white/48 md:text-right">
+          <div className="max-w-sm space-y-1.5 text-[13px] leading-relaxed text-white/66 md:text-right">
             <p>
               Hover or click any builder or release to isolate collaborations.
               Double-click any project node to open its file.
             </p>
-            <p className="font-mono-tech text-[11px] text-white/36">
+            <p className="font-mono-tech text-[11px] text-white/62">
               {visibleCounts.builders} builders · {visibleCounts.products}{" "}
               releases · {visibleCounts.edges} links
             </p>
@@ -164,27 +209,27 @@ export function GraphPage({ dataset }: GraphPageProps) {
         {/* Hairline filter bar */}
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
           <div className="relative min-w-[200px] max-w-xs flex-1 border-b border-white/[0.18] transition-colors focus-within:border-white/70">
-            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/35" />
+            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/58" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Highlight builder or project..."
-              className="w-full bg-transparent py-1.5 pr-7 pl-6 text-[13px] text-white placeholder:text-white/32 focus-visible:outline-none"
+              className="w-full bg-transparent py-1.5 pr-7 pl-6 text-[13px] text-white placeholder:text-white/58 focus-visible:outline-none"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery("")}
                 aria-label="Clear highlight search"
-                className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer p-1 text-white/40 hover:text-white"
+                className="absolute top-1/2 right-0 -translate-y-1/2 cursor-pointer p-1 text-white/62 hover:text-white"
               >
                 <X className="h-3 w-3" />
               </button>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-4 text-[12px] text-white/50 sm:gap-5">
+          <div className="flex flex-wrap items-center gap-4 text-[12px] text-white/66 sm:gap-5">
             <MinimalSelect
               ariaLabel="Filter by stack layer"
               value={layerFilter}
@@ -221,7 +266,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
               className={`cursor-pointer transition-colors ${
                 collabOnly
                   ? "font-medium text-white"
-                  : "text-white/45 hover:text-white"
+                  : "text-white/66 hover:text-white"
               }`}
             >
               Multi-builder
@@ -233,7 +278,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
               className={`hidden sm:inline cursor-pointer transition-colors ${
                 showAllLabels
                   ? "font-medium text-white"
-                  : "text-white/45 hover:text-white"
+                  : "text-white/66 hover:text-white"
               }`}
             >
               All labels
@@ -246,7 +291,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                 className={`cursor-pointer transition-colors ${
                   layoutMode === "constellation"
                     ? "font-medium text-white"
-                    : "text-white/40 hover:text-white"
+                    : "text-white/62 hover:text-white"
                 }`}
               >
                 Constellation
@@ -257,7 +302,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                 className={`cursor-pointer transition-colors ${
                   layoutMode === "orbit"
                     ? "font-medium text-white"
-                    : "text-white/40 hover:text-white"
+                    : "text-white/62 hover:text-white"
                 }`}
               >
                 Stack orbit
@@ -268,13 +313,15 @@ export function GraphPage({ dataset }: GraphPageProps) {
               <button
                 type="button"
                 onClick={() => {
-                  setCategoryFilter("all");
-                  setLayerFilter("all");
-                  setCollabOnly(false);
-                  setSearchQuery("");
-                  setSelectedNodeId(null);
+                  void setGraphState({
+                    cat: "all",
+                    layer: "all",
+                    collab: false,
+                    q: "",
+                    node: null,
+                  });
                 }}
-                className="cursor-pointer text-white/45 underline decoration-white/25 underline-offset-4 hover:text-white"
+                className="cursor-pointer text-white/62 underline decoration-white/30 underline-offset-4 hover:text-white"
               >
                 Reset
               </button>
@@ -302,7 +349,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
             {selectedNode.kind === "product" && selectedNode.product ? (
               <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
                 <div className="space-y-2.5 max-w-2xl">
-                  <div className="flex flex-wrap items-center gap-2.5 font-mono-tech text-[11px] text-white/45">
+                  <div className="flex flex-wrap items-center gap-2.5 font-mono-tech text-[11px] text-white/66">
                     <span className="uppercase tracking-[0.1em] text-white/70">
                       {selectedNode.product.category}
                     </span>
@@ -333,7 +380,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                   </p>
                   {selectedConnections.length > 0 && (
                     <div className="flex flex-wrap items-center gap-2 pt-1">
-                      <span className="anomaly-eyebrow text-[10px] text-white/35 mr-1">
+                      <span className="anomaly-eyebrow text-[10px] text-white/58 mr-1">
                         Builders:
                       </span>
                       {selectedConnections.map((b) => (
@@ -369,7 +416,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                   <button
                     type="button"
                     onClick={() => setSelectedNodeId(null)}
-                    className="cursor-pointer border border-white/[0.14] px-3 py-2 text-xs text-white/55 transition-colors hover:border-white/40 hover:text-white"
+                    className="cursor-pointer border border-white/[0.14] px-3 py-2 text-xs text-white/66 transition-colors hover:border-white/40 hover:text-white"
                   >
                     Close
                   </button>
@@ -388,7 +435,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                       <h2 className="anomaly-heading text-2xl text-white">
                         {selectedNode.builder.name}
                       </h2>
-                      <div className="font-mono-tech text-xs text-white/45">
+                      <div className="font-mono-tech text-xs text-white/66">
                         @{selectedNode.builder.handle} ·{" "}
                         {selectedNode.builder.role}
                       </div>
@@ -399,7 +446,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                   </p>
                   {selectedConnections.length > 0 && (
                     <div className="flex flex-wrap items-center gap-2 pt-1">
-                      <span className="anomaly-eyebrow text-[10px] text-white/35 mr-1">
+                      <span className="anomaly-eyebrow text-[10px] text-white/58 mr-1">
                         Connected works ({selectedConnections.length}):
                       </span>
                       {selectedConnections.slice(0, 14).map((p) => (
@@ -413,7 +460,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                         </button>
                       ))}
                       {selectedConnections.length > 14 && (
-                        <span className="font-mono-tech text-[11px] text-white/38">
+                        <span className="font-mono-tech text-[11px] text-white/62">
                           +{selectedConnections.length - 14} more
                         </span>
                       )}
@@ -450,7 +497,7 @@ export function GraphPage({ dataset }: GraphPageProps) {
                   <button
                     type="button"
                     onClick={() => setSelectedNodeId(null)}
-                    className="cursor-pointer border border-white/[0.14] px-3 py-2 text-xs text-white/55 transition-colors hover:border-white/40 hover:text-white"
+                    className="cursor-pointer border border-white/[0.14] px-3 py-2 text-xs text-white/66 transition-colors hover:border-white/40 hover:text-white"
                   >
                     Close
                   </button>

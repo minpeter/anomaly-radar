@@ -40,12 +40,12 @@ export function ProductTable({
               <div className="flex items-center gap-2.5">
                 <ProductBrandTitle product={p} size="sm" active eager />
                 {p.video && (
-                  <span className="font-mono-tech text-[10px] uppercase tracking-[0.06em] text-white/35">
+                  <span className="font-mono-tech text-[10px] uppercase tracking-[0.06em] text-white/58">
                     Film
                   </span>
                 )}
               </div>
-              <p className="mt-1 truncate max-w-[380px] text-xs text-white/45">
+              <p className="mt-1 truncate max-w-[380px] text-xs text-white/66">
                 {p.tagline}
               </p>
             </div>
@@ -55,7 +55,7 @@ export function ProductTable({
       columnHelper.accessor("category", {
         header: "Category",
         cell: (info) => (
-          <span className="text-xs text-white/55">{info.getValue()}</span>
+          <span className="text-xs text-white/66">{info.getValue()}</span>
         ),
       }),
       columnHelper.accessor("builders", {
@@ -85,7 +85,7 @@ export function ProductTable({
       columnHelper.accessor("language", {
         header: "Lang",
         cell: (info) => (
-          <span className="font-mono-tech text-xs text-white/45">
+          <span className="font-mono-tech text-xs text-white/66">
             {info.getValue()}
           </span>
         ),
@@ -98,7 +98,7 @@ export function ProductTable({
             <span className="inline-flex items-center gap-1.5 font-mono-tech text-xs text-white/75">
               <span>{info.getValue() > 0 ? formatNumber(info.getValue()) : "—"}</span>
               {p.live && p.live.starDelta > 0 && (
-                <span className="text-[10px] text-white/50">
+                <span className="text-[10px] text-white/66">
                   +{formatNumber(p.live.starDelta)}
                 </span>
               )}
@@ -109,7 +109,7 @@ export function ProductTable({
       columnHelper.accessor("latestRelease", {
         header: "Release",
         cell: (info) => (
-          <span className="font-mono-tech text-xs text-white/45">
+          <span className="font-mono-tech text-xs text-white/66">
             {formatReleaseTag(info.getValue()) || "—"}
           </span>
         ),
@@ -117,7 +117,7 @@ export function ProductTable({
       columnHelper.accessor("pushedAt", {
         header: "Updated",
         cell: (info) => (
-          <span className="font-mono-tech text-xs text-white/40">
+          <span className="font-mono-tech text-xs text-white/62">
             {formatShortDate(info.getValue())}
           </span>
         ),
@@ -152,7 +152,7 @@ export function ProductTable({
                         ? header.column.getToggleSortingHandler()
                         : undefined
                     }
-                    className={`py-3 pr-4 anomaly-eyebrow text-white/40 ${
+                    className={`py-3 pr-4 anomaly-eyebrow text-white/62 ${
                       canSort ? "cursor-pointer select-none hover:text-white" : ""
                     }`}
                   >

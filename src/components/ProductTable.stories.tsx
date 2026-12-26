@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, fn, userEvent, within } from "storybook/test";
 import { ProductTable } from "./ProductTable";
 import type { BuilderProfile, ProductItem } from "../data/types";
 
@@ -160,11 +161,21 @@ const meta: Meta<typeof ProductTable> = {
   args: {
     products: MOCK_PRODUCTS,
     builderMap: MOCK_BUILDERS,
-    onSelect: () => {},
+    onSelect: fn(),
   },
 };
 
 export default meta;
 type Story = StoryObj<typeof ProductTable>;
 
-export const CatalogLedger: Story = {};
+export const CatalogLedger: Story = {
+  play: async ({ canvasElement, args }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByText("Hex")).toBeVisible();
+    await expect(canvas.getByText("SST")).toBeVisible();
+    const productHeader = canvas.getByRole("columnheader", { name: /Product/i });
+    await userEvent.click(productHeader);
+    await userEvent.click(canvas.getByText("Hex"));
+    await expect(args.onSelect).toHaveBeenCalledWith("hex");
+  },
+};

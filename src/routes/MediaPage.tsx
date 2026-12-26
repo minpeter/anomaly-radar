@@ -57,7 +57,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
           <h1 className="anomaly-display text-4xl sm:text-6xl text-white">
             Films &amp; stills.
           </h1>
-          <p className="max-w-sm text-[13px] leading-relaxed text-white/48 md:text-right">
+          <p className="max-w-sm text-[13px] leading-relaxed text-white/66 md:text-right">
             {counts.video} launch films, {counts.screenshot} product stills, and{" "}
             {counts.logo + counts.brand} identity marks archived directly from
             Anomaly releases.
@@ -66,13 +66,13 @@ export function MediaPage({ dataset }: MediaPageProps) {
 
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
           <div className="relative flex-1 min-w-[220px] max-w-md border-b border-white/[0.18] focus-within:border-white/70 transition-colors">
-            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/35" />
+            <Search className="pointer-events-none absolute top-1/2 left-0 h-3.5 w-3.5 -translate-y-1/2 text-white/58" />
             <input
               type="text"
               value={filters.q}
               onChange={(e) => setFilters({ q: e.target.value })}
               placeholder="Search films, stills, or marks..."
-              className="w-full bg-transparent py-2 pr-3 pl-6 text-[13px] text-white placeholder:text-white/32 focus-visible:outline-none"
+              className="w-full bg-transparent py-2 pr-3 pl-6 text-[13px] text-white placeholder:text-white/58 focus-visible:outline-none"
             />
           </div>
 
@@ -85,7 +85,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                 className={`cursor-pointer capitalize transition-colors ${
                   filters.media === kind
                     ? "text-white"
-                    : "text-white/40 hover:text-white/80"
+                    : "text-white/62 hover:text-white/80"
                 }`}
               >
                 {kind === "video"
@@ -95,7 +95,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                     : kind === "logo"
                       ? "Marks"
                       : "All"}{" "}
-                <span className="font-mono-tech text-[10px] text-white/30">
+                <span className="font-mono-tech text-[10px] text-white/58">
                   {kind === "logo" ? counts.logo + counts.brand : counts[kind]}
                 </span>
               </button>
@@ -108,7 +108,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
         {/* Launch films */}
         {videos.length > 0 && (
           <section className="space-y-6">
-            <h2 className="anomaly-eyebrow text-white/45">
+            <h2 className="anomaly-eyebrow text-white/66">
               Launch films ({videos.length})
             </h2>
             <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2">
@@ -126,13 +126,13 @@ export function MediaPage({ dataset }: MediaPageProps) {
                       <h3 className="anomaly-heading text-xl text-white">
                         {v.title}
                       </h3>
-                      <p className="mt-1 text-xs text-white/48">{v.subtitle}</p>
+                      <p className="mt-1 text-xs text-white/66">{v.subtitle}</p>
                     </div>
                     {v.productSlug && (
                       <button
                         type="button"
                         onClick={() => openProduct(v.productSlug!)}
-                        className="shrink-0 cursor-pointer text-xs text-white/55 transition-colors hover:text-white"
+                        className="shrink-0 cursor-pointer text-xs text-white/66 transition-colors hover:text-white"
                       >
                         Open file
                       </button>
@@ -147,7 +147,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
         {/* Product stills */}
         {screenshots.length > 0 && (
           <section className="space-y-6 border-t border-white/[0.1] pt-12">
-            <h2 className="anomaly-eyebrow text-white/45">
+            <h2 className="anomaly-eyebrow text-white/66">
               Product stills ({screenshots.length})
             </h2>
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -171,7 +171,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                     <span className="text-sm text-white/85 group-hover:text-white">
                       {s.title}
                     </span>
-                    <span className="font-mono-tech text-[10px] text-white/32">
+                    <span className="font-mono-tech text-[10px] text-white/58">
                       {s.src.split("/").pop()}
                     </span>
                   </div>
@@ -184,7 +184,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
         {/* Marks & identity */}
         {marks.length > 0 && (
           <section className="space-y-6 border-t border-white/[0.1] pt-12">
-            <h2 className="anomaly-eyebrow text-white/45">
+            <h2 className="anomaly-eyebrow text-white/66">
               Marks &amp; identity ({marks.length})
             </h2>
             <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 md:grid-cols-6">
@@ -201,7 +201,7 @@ export function MediaPage({ dataset }: MediaPageProps) {
                     loading="lazy"
                     className="h-10 max-w-full object-contain opacity-85 transition-opacity group-hover:opacity-100"
                   />
-                  <span className="truncate max-w-full text-[11px] text-white/50 group-hover:text-white">
+                  <span className="truncate max-w-full text-[11px] text-white/66 group-hover:text-white">
                     {m.title.replace(" Mark", "")}
                   </span>
                 </button>

@@ -78,7 +78,7 @@ export function ShortcutsModal({
       >
         <div className="flex items-center justify-between border-b border-white/[0.1] px-6 py-4">
           <div>
-            <div className="anomaly-eyebrow text-[10px] text-white/40">
+            <div className="anomaly-eyebrow text-[10px] text-white/62">
               Keyboard Navigation
             </div>
             <h2 className="anomaly-heading mt-1 text-lg text-white">
@@ -89,7 +89,7 @@ export function ShortcutsModal({
             type="button"
             onClick={onClose}
             aria-label="Close shortcuts"
-            className="flex h-8 w-8 cursor-pointer items-center justify-center text-white/50 transition-colors hover:bg-white/[0.06] hover:text-white"
+            className="flex h-8 w-8 cursor-pointer items-center justify-center text-white/66 transition-colors hover:bg-white/[0.06] hover:text-white"
           >
             <X className="h-4 w-4" />
           </button>
@@ -98,7 +98,7 @@ export function ShortcutsModal({
         <div className="grid grid-cols-1 gap-8 p-6 sm:grid-cols-2 lg:grid-cols-3">
           {GROUPS.map((group) => (
             <div key={group.title} className="space-y-3">
-              <div className="anomaly-eyebrow text-[10px] text-white/40">
+              <div className="anomaly-eyebrow text-[10px] text-white/62">
                 {group.title}
               </div>
               <div className="space-y-2.5">
@@ -125,7 +125,7 @@ export function ShortcutsModal({
           ))}
         </div>
 
-        <div className="flex items-center justify-between border-t border-white/[0.08] px-6 py-3 font-mono-tech text-[10px] text-white/35">
+        <div className="flex items-center justify-between border-t border-white/[0.08] px-6 py-3 font-mono-tech text-[10px] text-white/58">
           <span>Disabled while typing inside inputs</span>
           <span>Press ? or ESC to close</span>
         </div>

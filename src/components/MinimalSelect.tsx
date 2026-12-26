@@ -61,7 +61,7 @@ export function MinimalSelect({
         className={`inline-flex cursor-pointer items-center gap-1.5 py-1 text-[12px] transition-colors ${
           open || value !== options[0]?.value
             ? "text-white"
-            : "text-white/55 hover:text-white"
+            : "text-white/66 hover:text-white"
         }`}
       >
         {active?.avatar && (
@@ -73,7 +73,7 @@ export function MinimalSelect({
         )}
         <span>{active?.label}</span>
         <ChevronDown
-          className={`h-3 w-3 text-white/40 transition-transform duration-150 ${
+          className={`h-3 w-3 text-white/62 transition-transform duration-150 ${
             open ? "rotate-180 text-white/75" : ""
           }`}
         />
@@ -121,7 +121,7 @@ export function MinimalSelect({
                 </span>
                 <span className="flex shrink-0 items-center gap-2">
                   {opt.meta && (
-                    <span className="font-mono-tech text-[10px] text-white/35">
+                    <span className="font-mono-tech text-[10px] text-white/58">
                       {opt.meta}
                     </span>
                   )}

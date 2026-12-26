@@ -33,6 +33,9 @@ export type MediaKindFilter = (typeof MEDIA_KIND_OPTIONS)[number];
 export const FEED_MEDIA_OPTIONS = ["all", "video", "image"] as const;
 export type FeedMediaFilter = (typeof FEED_MEDIA_OPTIONS)[number];
 
+export const GRAPH_LAYOUT_OPTIONS = ["constellation", "orbit"] as const;
+export type GraphLayoutOption = (typeof GRAPH_LAYOUT_OPTIONS)[number];
+
 export const catalogParsers = {
   q: parseAsString.withDefault(""),
   cat: parseAsString.withDefault("all"),
@@ -54,6 +57,16 @@ export const feedParsers = {
 export const mediaParsers = {
   q: parseAsString.withDefault(""),
   media: parseAsStringLiteral(MEDIA_KIND_OPTIONS).withDefault("all"),
+};
+
+export const graphParsers = {
+  mode: parseAsStringLiteral(GRAPH_LAYOUT_OPTIONS).withDefault("constellation"),
+  node: parseAsString,
+  cat: parseAsString.withDefault("all"),
+  layer: parseAsString.withDefault("all"),
+  collab: parseAsBoolean.withDefault(false),
+  labels: parseAsBoolean.withDefault(false),
+  q: parseAsString.withDefault(""),
 };
 
 export const itemParser = parseAsString;
