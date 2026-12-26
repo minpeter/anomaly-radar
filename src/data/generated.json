@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T22:20:18.643Z",
-  "asOfDate": "2026-12-25",
+  "generatedAt": "2026-12-26T03:55:51.010Z",
+  "asOfDate": "2026-12-26",
   "stats": {
     "totalOrgRepos": 114,
     "indexedProducts": 77,
-    "totalStars": 359924,
+    "totalStars": 361232,
     "buildersCount": 23,
     "dispatchesCount": 242,
     "localAssetsCount": 194,
@@ -19,12 +19,12 @@
       "category": "Flagship",
       "status": "flagship",
       "featured": true,
-      "stars": 236317,
-      "forks": 32685,
+      "stars": 236387,
+      "forks": 32703,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v2.6.7",
-      "pushedAt": "2026-12-25T21:54:26Z",
+      "pushedAt": "2026-12-26T03:33:37Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "homepage": "https://opencode.ai",
       "githubUrl": "https://github.com/anomalyco/opencode",
@@ -97,12 +97,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14660,
-      "forks": 676,
+      "stars": 14702,
+      "forks": 682,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-25T22:17:19Z",
+      "pushedAt": "2026-12-26T03:54:07Z",
       "createdAt": "2026-10-22T05:51:40Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/rune",
@@ -154,7 +154,7 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14235,
+      "stars": 14239,
       "forks": 863,
       "language": "TypeScript",
       "license": "MIT",
@@ -211,6 +211,72 @@
       "stackLayer": "ui"
     },
     {
+      "slug": "blood",
+      "name": "Blood",
+      "tagline": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
+      "description": "A stupidly fast language for building anything.",
+      "category": "Systems & Blood",
+      "status": "flagship",
+      "featured": true,
+      "stars": 11937,
+      "forks": 437,
+      "language": "Blood",
+      "license": "MIT",
+      "latestRelease": "v0.0.23",
+      "pushedAt": "2026-12-26T03:54:47Z",
+      "createdAt": "2026-12-12T01:26:58Z",
+      "homepage": "https://blood-lang.org",
+      "githubUrl": "https://github.com/anomalyco/blood",
+      "xUrl": "https://x.com/kitlangton/status/2135472599459320165",
+      "builders": [
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 2
+        },
+        {
+          "handle": "adamhearn",
+          "name": "Adam Hearn"
+        },
+        {
+          "handle": "rekram11",
+          "name": "Aiden Cline"
+        },
+        {
+          "handle": "Tarquinen",
+          "name": "Dan Smolsky"
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad"
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/blood.svg",
+      "heroImage": "/assets/products/blood-card.png",
+      "gallery": [
+        "/assets/products/blood-card.png",
+        "/assets/products/blood-ui.png",
+        "/assets/products/blood-beat.png",
+        "/assets/products/blood.png"
+      ],
+      "video": "/assets/videos/blood-launch.mp4",
+      "highlights": [
+        "Publicly launched Dec 22, 2026 (v0.0.19 → v0.0.23) — surged to 10.7k+ GitHub stars & #1 on Hacker News (623 pts) in 72 hours",
+        "52.4M+ deduplicated lines of Blood across 1,631+ public GitHub repos within 3 days · Windows x86-64 builds · @blood_lang (14.2k followers) · tree-sitter-blood",
+        "Self-hosting zero-unsafe compiler with typed effects, incremental 0.2s checks, native pkg/ui, WASM & Discord (discord.gg/blood-lang)"
+      ],
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "stackLayer": "foundation"
+    },
+    {
       "slug": "hex",
       "name": "Hex",
       "tagline": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
@@ -218,12 +284,12 @@
       "category": "Native Apps",
       "status": "flagship",
       "featured": true,
-      "stars": 11873,
-      "forks": 942,
+      "stars": 11892,
+      "forks": 943,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v3.9.1",
-      "pushedAt": "2026-12-25T21:54:58Z",
+      "pushedAt": "2026-12-26T02:00:07Z",
       "createdAt": "2026-07-17T23:48:56Z",
       "homepage": "https://anoma.ly/hex",
       "githubUrl": "https://github.com/anomalyco/hex",
@@ -290,72 +356,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "blood",
-      "name": "Blood",
-      "tagline": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
-      "description": "A stupidly fast language for building anything.",
-      "category": "Systems & Blood",
-      "status": "flagship",
-      "featured": true,
-      "stars": 11476,
-      "forks": 419,
-      "language": "Blood",
-      "license": "MIT",
-      "latestRelease": "v0.0.23",
-      "pushedAt": "2026-12-25T22:20:10Z",
-      "createdAt": "2026-12-12T01:26:58Z",
-      "homepage": "https://blood-lang.org",
-      "githubUrl": "https://github.com/anomalyco/blood",
-      "xUrl": "https://x.com/kitlangton/status/2135472599459320165",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 2
-        },
-        {
-          "handle": "adamhearn",
-          "name": "Adam Hearn"
-        },
-        {
-          "handle": "rekram11",
-          "name": "Aiden Cline"
-        },
-        {
-          "handle": "Tarquinen",
-          "name": "Dan Smolsky"
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/blood.svg",
-      "heroImage": "/assets/products/blood-card.png",
-      "gallery": [
-        "/assets/products/blood-card.png",
-        "/assets/products/blood-ui.png",
-        "/assets/products/blood-beat.png",
-        "/assets/products/blood.png"
-      ],
-      "video": "/assets/videos/blood-launch.mp4",
-      "highlights": [
-        "Publicly launched Dec 22, 2026 (v0.0.19 → v0.0.23) — surged to 10.7k+ GitHub stars & #1 on Hacker News (623 pts) in 72 hours",
-        "52.4M+ deduplicated lines of Blood across 1,631+ public GitHub repos within 3 days · Windows x86-64 builds · @blood_lang (14.2k followers) · tree-sitter-blood",
-        "Self-hosting zero-unsafe compiler with typed effects, incremental 0.2s checks, native pkg/ui, WASM & Discord (discord.gg/blood-lang)"
-      ],
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "stackLayer": "foundation"
-    },
-    {
       "slug": "tear",
       "name": "Tear",
       "tagline": "Deterministic simulation & model-based testing engine that finds deep concurrency bugs automatically.",
@@ -363,12 +363,12 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": true,
-      "stars": 2280,
-      "forks": 78,
+      "stars": 2285,
+      "forks": 79,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.4.0",
-      "pushedAt": "2026-12-25T21:34:16Z",
+      "pushedAt": "2026-12-26T03:18:10Z",
       "createdAt": "2026-12-10T17:27:35Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/tear",
@@ -419,12 +419,12 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 1785,
-      "forks": 88,
+      "stars": 1808,
+      "forks": 91,
       "language": "Rust",
       "license": null,
-      "latestRelease": "v1.5.20",
-      "pushedAt": "2026-12-25T22:08:18Z",
+      "latestRelease": "v1.5.21",
+      "pushedAt": "2026-12-26T03:54:48Z",
       "createdAt": "2026-12-02T21:57:58Z",
       "homepage": "https://anoma.ly/darkline",
       "githubUrl": "https://github.com/anomalyco/darkline",
@@ -465,12 +465,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1564,
-      "forks": 82,
+      "stars": 1578,
+      "forks": 83,
       "language": "Rust",
       "license": "NOASSERTION",
       "latestRelease": "v0.7.5",
-      "pushedAt": "2026-12-25T21:52:01Z",
+      "pushedAt": "2026-12-26T03:54:51Z",
       "createdAt": "2026-12-08T14:52:28Z",
       "homepage": "https://anoma.ly/baku",
       "githubUrl": "https://github.com/anomalyco/baku",
@@ -522,7 +522,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1215,
+      "stars": 1217,
       "forks": 26,
       "language": "TypeScript",
       "license": "OFL-1.1",
@@ -568,12 +568,12 @@
       "category": "Core Stack",
       "status": "new",
       "featured": true,
-      "stars": 907,
-      "forks": 37,
+      "stars": 909,
+      "forks": 38,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v0.21.0",
-      "pushedAt": "2026-12-25T21:31:11Z",
+      "pushedAt": "2026-12-26T01:37:04Z",
       "createdAt": "2026-11-13T23:03:51Z",
       "homepage": "https://psychoscript.com",
       "githubUrl": "https://github.com/anomalyco/psychoscript",
@@ -625,8 +625,8 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 308,
-      "forks": 25,
+      "stars": 310,
+      "forks": 26,
       "language": "Blood",
       "license": null,
       "latestRelease": "v0.3.2",
@@ -720,7 +720,7 @@
       "language": "Blood",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-25T09:52:52Z",
+      "pushedAt": "2026-12-26T01:09:36Z",
       "createdAt": "2026-12-24T23:14:44Z",
       "homepage": "https://blood-watch.kit-langton.workers.dev",
       "githubUrl": "https://github.com/anomalyco/blood-watch",
@@ -1246,7 +1246,7 @@
       "category": "Dev & Infra",
       "status": "flagship",
       "featured": false,
-      "stars": 26510,
+      "stars": 26512,
       "forks": 2145,
       "language": "TypeScript",
       "license": "MIT",
@@ -1300,12 +1300,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": false,
-      "stars": 8100,
+      "stars": 8108,
       "forks": 2489,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-25T19:09:20Z",
+      "pushedAt": "2026-12-26T00:45:52Z",
       "createdAt": "2025-06-04T20:51:31Z",
       "homepage": "https://models.dev",
       "githubUrl": "https://github.com/anomalyco/models.dev",
@@ -1412,7 +1412,7 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 1634,
+      "stars": 1638,
       "forks": 132,
       "language": "TypeScript",
       "license": "MIT",
@@ -1526,7 +1526,7 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 1150,
+      "stars": 1153,
       "forks": 64,
       "language": "Rust",
       "license": "MIT",
@@ -1585,8 +1585,8 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 1034,
-      "forks": 43,
+      "stars": 1037,
+      "forks": 44,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
@@ -1638,7 +1638,7 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 840,
+      "stars": 845,
       "forks": 61,
       "language": "Rust",
       "license": "MIT",
@@ -1739,7 +1739,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 354,
+      "stars": 356,
       "forks": 15,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -1794,6 +1794,64 @@
       "stackLayer": "apps"
     },
     {
+      "slug": "nightmail",
+      "name": "Nightmail",
+      "tagline": "Email, finally fixed — multi-domain SMTP/IMAP platform with Subtenants, collaborative editor & BYO AWS.",
+      "description": "Nightmail: email, finally fixed.",
+      "category": "Native Apps",
+      "status": "active",
+      "featured": false,
+      "stars": 321,
+      "forks": 36,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": "v0.6.1",
+      "pushedAt": "2026-12-25T16:59:28Z",
+      "createdAt": "2026-11-09T22:09:40Z",
+      "homepage": "https://nightmail.dev",
+      "githubUrl": "https://github.com/anomalyco/nightmail",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 4766
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad",
+          "commits": 78
+        },
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 54
+        },
+        {
+          "handle": "mattstyles333",
+          "name": "mattstyles333",
+          "commits": 3
+        }
+      ],
+      "wordmark": "/assets/wordmarks/nightmail.svg",
+      "logo": "/assets/logos/nightmail.svg",
+      "heroImage": "/assets/products/nightmail-dashboard.png",
+      "gallery": [
+        "/assets/products/nightmail-dashboard.png",
+        "/assets/products/nightmail-scene.webp",
+        "/assets/products/nightmail.png"
+      ],
+      "video": null,
+      "highlights": [
+        "4,766+ commits by Ryan Vogel (@ryanvogel) with Subtenants, collaborative campaign editor & own inbound mail infra ($0.20/1k, 5k free/mo)",
+        "Pairs with Crypt (Blood mail client) and Sidetone (formerly Hark, iPhone paging & approvals)"
+      ],
+      "topics": [
+        "email"
+      ],
+      "stackLayer": "apps"
+    },
+    {
       "slug": "textjs",
       "name": "TextJS",
       "tagline": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
@@ -1842,64 +1900,6 @@
         "Runs real React components, OpenCode, and even Doom inside Chrome DevTools console"
       ],
       "topics": [],
-      "stackLayer": "apps"
-    },
-    {
-      "slug": "nightmail",
-      "name": "Nightmail",
-      "tagline": "Email, finally fixed — multi-domain SMTP/IMAP platform with Subtenants, collaborative editor & BYO AWS.",
-      "description": "Nightmail: email, finally fixed.",
-      "category": "Native Apps",
-      "status": "active",
-      "featured": false,
-      "stars": 319,
-      "forks": 36,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": "v0.6.1",
-      "pushedAt": "2026-12-25T16:59:28Z",
-      "createdAt": "2026-11-09T22:09:40Z",
-      "homepage": "https://nightmail.dev",
-      "githubUrl": "https://github.com/anomalyco/nightmail",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 4766
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad",
-          "commits": 78
-        },
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 54
-        },
-        {
-          "handle": "mattstyles333",
-          "name": "mattstyles333",
-          "commits": 3
-        }
-      ],
-      "wordmark": "/assets/wordmarks/nightmail.svg",
-      "logo": "/assets/logos/nightmail.svg",
-      "heroImage": "/assets/products/nightmail-dashboard.png",
-      "gallery": [
-        "/assets/products/nightmail-dashboard.png",
-        "/assets/products/nightmail-scene.webp",
-        "/assets/products/nightmail.png"
-      ],
-      "video": null,
-      "highlights": [
-        "4,766+ commits by Ryan Vogel (@ryanvogel) with Subtenants, collaborative campaign editor & own inbound mail infra ($0.20/1k, 5k free/mo)",
-        "Pairs with Crypt (Blood mail client) and Sidetone (formerly Hark, iPhone paging & approvals)"
-      ],
-      "topics": [
-        "email"
-      ],
       "stackLayer": "apps"
     },
     {
@@ -2056,7 +2056,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "latestRelease": null,
-      "pushedAt": "2026-12-25T21:39:12Z",
+      "pushedAt": "2026-12-26T03:24:36Z",
       "createdAt": "2026-12-01T19:23:43Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/wrath",
@@ -2099,12 +2099,12 @@
       "category": "Flagship",
       "status": "new",
       "featured": false,
-      "stars": 160,
-      "forks": 85,
+      "stars": 165,
+      "forks": 86,
       "language": "Swift",
       "license": "MIT",
       "latestRelease": "android/v0.9.15",
-      "pushedAt": "2026-12-25T21:17:02Z",
+      "pushedAt": "2026-12-25T22:21:39Z",
       "createdAt": "2026-12-03T23:41:46Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/opencode-mobile",
@@ -2198,7 +2198,7 @@
       "status": "new",
       "featured": false,
       "stars": 139,
-      "forks": 2,
+      "forks": 3,
       "language": "Blood",
       "license": null,
       "latestRelease": "v0.3.14",
@@ -2614,6 +2614,44 @@
       "stackLayer": "foundation"
     },
     {
+      "slug": "phonecall",
+      "name": "Phonecall",
+      "tagline": "Let your AI agent make real phone calls via Grok Voice + Twilio on Cloudflare with mid-call questions.",
+      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
+      "category": "Agent Tools",
+      "status": "new",
+      "featured": false,
+      "stars": 26,
+      "forks": 8,
+      "language": "TypeScript",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-11-14T03:47:55Z",
+      "createdAt": "2026-11-04T19:15:22Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/phonecall",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "ryanvogel",
+          "name": "Ryan Vogel",
+          "commits": 1
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": "/assets/products/phonecall.png",
+      "gallery": [
+        "/assets/products/phonecall.png"
+      ],
+      "video": null,
+      "highlights": [
+        "CLI + MCP server for autonomous voice calls by Ryan Vogel"
+      ],
+      "topics": [],
+      "stackLayer": "runtime"
+    },
+    {
       "slug": "opentui-index",
       "name": "OpenTUI Package Index",
       "tagline": "Official package directory and community registry powering opentui.com/packages.",
@@ -2659,44 +2697,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "phonecall",
-      "name": "Phonecall",
-      "tagline": "Let your AI agent make real phone calls via Grok Voice + Twilio on Cloudflare with mid-call questions.",
-      "description": "Let your agent make phone calls: Grok Voice + Twilio on Cloudflare, with mid-call questions, a CLI and an MCP server",
-      "category": "Agent Tools",
-      "status": "new",
-      "featured": false,
-      "stars": 25,
-      "forks": 8,
-      "language": "TypeScript",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-11-14T03:47:55Z",
-      "createdAt": "2026-11-04T19:15:22Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/phonecall",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "ryanvogel",
-          "name": "Ryan Vogel",
-          "commits": 1
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": "/assets/products/phonecall.png",
-      "gallery": [
-        "/assets/products/phonecall.png"
-      ],
-      "video": null,
-      "highlights": [
-        "CLI + MCP server for autonomous voice calls by Ryan Vogel"
-      ],
-      "topics": [],
-      "stackLayer": "runtime"
-    },
-    {
       "slug": "anomaly-rune-ui",
       "name": "Anomaly Rune UI",
       "tagline": "Alpha shared Anomaly design system components and interactive showcase built natively on Rune.",
@@ -2731,6 +2731,53 @@
       ],
       "topics": [],
       "stackLayer": "ui"
+    },
+    {
+      "slug": "blood-benchmarks",
+      "name": "Blood Benchmarks",
+      "tagline": "Reproducible, zero-unsafe Blood benchmark suite vs Rust, C, C++, Go, Zig & Rattle with honest gap disclosures.",
+      "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
+      "category": "Systems & Blood",
+      "status": "new",
+      "featured": false,
+      "stars": 23,
+      "forks": 2,
+      "language": "Blood",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-12-25T09:11:05Z",
+      "createdAt": "2026-12-22T20:25:51Z",
+      "homepage": "https://blood-lang.org/#bench",
+      "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
+      "xUrl": "https://x.com/kitlangton/status/2135472601015427407",
+      "builders": [
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 3
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/blood.svg",
+      "heroImage": "/assets/products/blood-benchmarks.png",
+      "gallery": [
+        "/assets/products/blood-benchmarks.png",
+        "/assets/demos/blood-benchmarks-stdlib.png",
+        "/assets/demos/blood-benchmarks-gaps.png"
+      ],
+      "video": null,
+      "highlights": [
+        "42 reproducible benchmark suites with 0 unsafe across 113 .blood files (57.8k LOC) gated by bbench statistical A/A checks",
+        "Headline results: 2.37× faster than ripgrep, 15× faster than jq, 3.24× faster 4K PNG decode than libpng, 1.36× smaller gzipped WASM than Rust",
+        "Publishes raw bbench.v1 JSON receipts and an explicit 'Where Blood still trails' honest-gaps chart"
+      ],
+      "topics": [
+        "blood",
+        "benchmarks",
+        "performance",
+        "systems"
+      ],
+      "stackLayer": "foundation"
     },
     {
       "slug": "graft",
@@ -2818,53 +2865,6 @@
       "stackLayer": "apps"
     },
     {
-      "slug": "blood-benchmarks",
-      "name": "Blood Benchmarks",
-      "tagline": "Reproducible, zero-unsafe Blood benchmark suite vs Rust, C, C++, Go, Zig & Rattle with honest gap disclosures.",
-      "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
-      "category": "Systems & Blood",
-      "status": "new",
-      "featured": false,
-      "stars": 22,
-      "forks": 2,
-      "language": "Blood",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-25T09:11:05Z",
-      "createdAt": "2026-12-22T20:25:51Z",
-      "homepage": "https://blood-lang.org/#bench",
-      "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
-      "xUrl": "https://x.com/kitlangton/status/2135472601015427407",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 3
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/blood.svg",
-      "heroImage": "/assets/products/blood-benchmarks.png",
-      "gallery": [
-        "/assets/products/blood-benchmarks.png",
-        "/assets/demos/blood-benchmarks-stdlib.png",
-        "/assets/demos/blood-benchmarks-gaps.png"
-      ],
-      "video": null,
-      "highlights": [
-        "42 reproducible benchmark suites with 0 unsafe across 113 .blood files (57.8k LOC) gated by bbench statistical A/A checks",
-        "Headline results: 2.37× faster than ripgrep, 15× faster than jq, 3.24× faster 4K PNG decode than libpng, 1.36× smaller gzipped WASM than Rust",
-        "Publishes raw bbench.v1 JSON receipts and an explicit 'Where Blood still trails' honest-gaps chart"
-      ],
-      "topics": [
-        "blood",
-        "benchmarks",
-        "performance",
-        "systems"
-      ],
-      "stackLayer": "foundation"
-    },
-    {
       "slug": "radiant",
       "name": "Radiant",
       "tagline": "Agent-native personal financial data hub with Plaid sync, non-destructive overlays, SQL & MCP.",
@@ -2877,7 +2877,7 @@
       "language": "TypeScript",
       "license": null,
       "latestRelease": null,
-      "pushedAt": "2026-12-21T21:36:34Z",
+      "pushedAt": "2026-12-26T03:50:02Z",
       "createdAt": "2026-11-25T19:30:08Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/radiant",
@@ -3776,8 +3776,8 @@
       "productSlugs": [
         "opencode",
         "rune",
-        "hex",
         "blood",
+        "hex",
         "darkline",
         "baku",
         "openmono",
@@ -3793,8 +3793,8 @@
         "opentunnel",
         "terminal-control",
         "isocast",
-        "textjs",
         "nightmail",
+        "textjs",
         "hokum",
         "strobe",
         "opencode-mobile",
@@ -3905,8 +3905,8 @@
       "productSlugs": [
         "opencode",
         "rune",
-        "hex",
         "blood",
+        "hex",
         "blood-watch",
         "blood-motion",
         "bpsx",
@@ -8416,58 +8416,13 @@
       "id": "media-32"
     },
     {
-      "title": "Hex",
-      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
-      "productSlug": "hex",
-      "kind": "screenshot",
-      "src": "/assets/products/hex-hero.webp",
-      "url": "https://anoma.ly/hex",
-      "id": "media-33"
-    },
-    {
-      "title": "Hex",
-      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
-      "productSlug": "hex",
-      "kind": "screenshot",
-      "src": "/assets/demos/hex-annotate.png",
-      "url": "https://anoma.ly/hex",
-      "id": "media-34"
-    },
-    {
-      "title": "Hex",
-      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
-      "productSlug": "hex",
-      "kind": "screenshot",
-      "src": "/assets/demos/blood-hex.jpg",
-      "url": "https://anoma.ly/hex",
-      "id": "media-35"
-    },
-    {
-      "title": "Hex",
-      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
-      "productSlug": "hex",
-      "kind": "screenshot",
-      "src": "/assets/products/hex.png",
-      "url": "https://anoma.ly/hex",
-      "id": "media-36"
-    },
-    {
-      "title": "Hex",
-      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
-      "productSlug": "hex",
-      "kind": "screenshot",
-      "src": "/assets/products/hex-output.png",
-      "url": "https://anoma.ly/hex",
-      "id": "media-37"
-    },
-    {
       "title": "Blood",
       "subtitle": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
       "productSlug": "blood",
       "kind": "screenshot",
       "src": "/assets/products/blood-card.png",
       "url": "https://blood-lang.org",
-      "id": "media-38"
+      "id": "media-33"
     },
     {
       "title": "Blood",
@@ -8476,7 +8431,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blood-ui.png",
       "url": "https://blood-lang.org",
-      "id": "media-39"
+      "id": "media-34"
     },
     {
       "title": "Blood",
@@ -8485,7 +8440,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blood-beat.png",
       "url": "https://blood-lang.org",
-      "id": "media-40"
+      "id": "media-35"
     },
     {
       "title": "Blood",
@@ -8494,6 +8449,51 @@
       "kind": "screenshot",
       "src": "/assets/products/blood.png",
       "url": "https://blood-lang.org",
+      "id": "media-36"
+    },
+    {
+      "title": "Hex",
+      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
+      "productSlug": "hex",
+      "kind": "screenshot",
+      "src": "/assets/products/hex-hero.webp",
+      "url": "https://anoma.ly/hex",
+      "id": "media-37"
+    },
+    {
+      "title": "Hex",
+      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
+      "productSlug": "hex",
+      "kind": "screenshot",
+      "src": "/assets/demos/hex-annotate.png",
+      "url": "https://anoma.ly/hex",
+      "id": "media-38"
+    },
+    {
+      "title": "Hex",
+      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
+      "productSlug": "hex",
+      "kind": "screenshot",
+      "src": "/assets/demos/blood-hex.jpg",
+      "url": "https://anoma.ly/hex",
+      "id": "media-39"
+    },
+    {
+      "title": "Hex",
+      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
+      "productSlug": "hex",
+      "kind": "screenshot",
+      "src": "/assets/products/hex.png",
+      "url": "https://anoma.ly/hex",
+      "id": "media-40"
+    },
+    {
+      "title": "Hex",
+      "subtitle": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
+      "productSlug": "hex",
+      "kind": "screenshot",
+      "src": "/assets/products/hex-output.png",
+      "url": "https://anoma.ly/hex",
       "id": "media-41"
     },
     {
@@ -8929,40 +8929,13 @@
       "id": "media-89"
     },
     {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/products/textjs-console.png",
-      "url": "https://textjs.org",
-      "id": "media-90"
-    },
-    {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/products/textjs.png",
-      "url": "https://textjs.org",
-      "id": "media-91"
-    },
-    {
-      "title": "TextJS",
-      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
-      "productSlug": "textjs",
-      "kind": "screenshot",
-      "src": "/assets/demos/devtools-opencode.jpg",
-      "url": "https://textjs.org",
-      "id": "media-92"
-    },
-    {
       "title": "Nightmail",
       "subtitle": "Email, finally fixed — multi-domain SMTP/IMAP platform with Subtenants, collaborative editor & BYO AWS.",
       "productSlug": "nightmail",
       "kind": "screenshot",
       "src": "/assets/products/nightmail-dashboard.png",
       "url": "https://nightmail.dev",
-      "id": "media-93"
+      "id": "media-90"
     },
     {
       "title": "Nightmail",
@@ -8971,7 +8944,7 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail-scene.webp",
       "url": "https://nightmail.dev",
-      "id": "media-94"
+      "id": "media-91"
     },
     {
       "title": "Nightmail",
@@ -8980,6 +8953,33 @@
       "kind": "screenshot",
       "src": "/assets/products/nightmail.png",
       "url": "https://nightmail.dev",
+      "id": "media-92"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/products/textjs-console.png",
+      "url": "https://textjs.org",
+      "id": "media-93"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/products/textjs.png",
+      "url": "https://textjs.org",
+      "id": "media-94"
+    },
+    {
+      "title": "TextJS",
+      "subtitle": "A React framework for building interactive apps (even OpenCode & Doom!) inside the browser console.",
+      "productSlug": "textjs",
+      "kind": "screenshot",
+      "src": "/assets/demos/devtools-opencode.jpg",
+      "url": "https://textjs.org",
       "id": "media-95"
     },
     {
@@ -9244,21 +9244,21 @@
       "id": "media-124"
     },
     {
-      "title": "Hex Mark",
-      "subtitle": "Native Apps · Rust",
-      "productSlug": "hex",
-      "kind": "logo",
-      "src": "/assets/logos/hex.svg",
-      "url": "https://anoma.ly/hex",
-      "id": "media-125"
-    },
-    {
       "title": "Blood Mark",
       "subtitle": "Systems & Blood · Blood",
       "productSlug": "blood",
       "kind": "logo",
       "src": "/assets/logos/blood.svg",
       "url": "https://blood-lang.org",
+      "id": "media-125"
+    },
+    {
+      "title": "Hex Mark",
+      "subtitle": "Native Apps · Rust",
+      "productSlug": "hex",
+      "kind": "logo",
+      "src": "/assets/logos/hex.svg",
+      "url": "https://anoma.ly/hex",
       "id": "media-126"
     },
     {
