@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T03:36:26.412Z",
+  "generatedAt": "2026-12-27T12:24:42.168Z",
   "asOfDate": "2026-12-27",
   "stats": {
-    "totalOrgRepos": 114,
+    "totalOrgRepos": 115,
     "indexedProducts": 77,
-    "totalStars": 366659,
+    "totalStars": 368459,
     "buildersCount": 23,
     "dispatchesCount": 242,
     "localAssetsCount": 194,
@@ -19,12 +19,12 @@
       "category": "Flagship",
       "status": "flagship",
       "featured": true,
-      "stars": 236647,
-      "forks": 32764,
+      "stars": 236753,
+      "forks": 32793,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v2.6.7",
-      "pushedAt": "2026-12-27T03:36:00Z",
+      "pushedAt": "2026-12-27T12:15:48Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "homepage": "https://opencode.ai",
       "githubUrl": "https://github.com/anomalyco/opencode",
@@ -97,12 +97,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14872,
-      "forks": 697,
+      "stars": 14963,
+      "forks": 703,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-26T20:30:29Z",
+      "pushedAt": "2026-12-27T12:20:13Z",
       "createdAt": "2026-10-22T05:51:40Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/rune",
@@ -147,6 +147,71 @@
       "stackLayer": "ui"
     },
     {
+      "slug": "blood",
+      "name": "Blood",
+      "tagline": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
+      "description": "A stupidly fast language for building anything.",
+      "category": "Systems & Blood",
+      "status": "flagship",
+      "featured": true,
+      "stars": 14842,
+      "forks": 605,
+      "language": "Blood",
+      "license": "MIT",
+      "latestRelease": "v0.0.25",
+      "pushedAt": "2026-12-27T12:24:34Z",
+      "createdAt": "2026-12-12T01:26:58Z",
+      "homepage": "https://blood-lang.org",
+      "githubUrl": "https://github.com/anomalyco/blood",
+      "xUrl": "https://x.com/kitlangton/status/2135472599459320165",
+      "builders": [
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 2
+        },
+        {
+          "handle": "adamhearn",
+          "name": "Adam Hearn"
+        },
+        {
+          "handle": "rekram11",
+          "name": "Aiden Cline"
+        },
+        {
+          "handle": "Tarquinen",
+          "name": "Dan Smolsky"
+        },
+        {
+          "handle": "thdxr",
+          "name": "Dax Raad"
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/blood.svg",
+      "heroImage": "/assets/products/blood-card.png",
+      "gallery": [
+        "/assets/products/blood-card.png",
+        "/assets/products/blood-ui.png",
+        "/assets/products/blood-beat.png",
+        "/assets/products/blood.png"
+      ],
+      "video": "/assets/videos/blood-launch.mp4",
+      "highlights": [
+        "Publicly launched Dec 22, 2026 (v0.0.19 → v0.0.23) — surged to 10.7k+ GitHub stars & #1 on Hacker News (623 pts) in 72 hours",
+        "52.4M+ deduplicated lines of Blood across 1,631+ public GitHub repos within 3 days · Windows x86-64 builds · @blood_lang (14.2k followers) · tree-sitter-blood",
+        "Self-hosting zero-unsafe compiler with typed effects, incremental 0.2s checks, native pkg/ui, WASM & Discord (discord.gg/blood-lang)"
+      ],
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "stackLayer": "foundation"
+    },
+    {
       "slug": "opentui",
       "name": "OpenTUI",
       "tagline": "High-performance Zig + TypeScript library for building rich terminal user interfaces with C-ABI plugins.",
@@ -154,7 +219,7 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": true,
-      "stars": 14263,
+      "stars": 14270,
       "forks": 864,
       "language": "TypeScript",
       "license": "MIT",
@@ -211,71 +276,6 @@
       "stackLayer": "ui"
     },
     {
-      "slug": "blood",
-      "name": "Blood",
-      "tagline": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
-      "description": "A stupidly fast language for building anything.",
-      "category": "Systems & Blood",
-      "status": "flagship",
-      "featured": true,
-      "stars": 13970,
-      "forks": 552,
-      "language": "Blood",
-      "license": "MIT",
-      "latestRelease": "v0.0.24",
-      "pushedAt": "2026-12-27T03:36:14Z",
-      "createdAt": "2026-12-12T01:26:58Z",
-      "homepage": "https://blood-lang.org",
-      "githubUrl": "https://github.com/anomalyco/blood",
-      "xUrl": "https://x.com/kitlangton/status/2135472599459320165",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 2
-        },
-        {
-          "handle": "adamhearn",
-          "name": "Adam Hearn"
-        },
-        {
-          "handle": "rekram11",
-          "name": "Aiden Cline"
-        },
-        {
-          "handle": "Tarquinen",
-          "name": "Dan Smolsky"
-        },
-        {
-          "handle": "thdxr",
-          "name": "Dax Raad"
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/blood.svg",
-      "heroImage": "/assets/products/blood-card.png",
-      "gallery": [
-        "/assets/products/blood-card.png",
-        "/assets/products/blood-ui.png",
-        "/assets/products/blood-beat.png",
-        "/assets/products/blood.png"
-      ],
-      "video": "/assets/videos/blood-launch.mp4",
-      "highlights": [
-        "Publicly launched Dec 22, 2026 (v0.0.19 → v0.0.23) — surged to 10.7k+ GitHub stars & #1 on Hacker News (623 pts) in 72 hours",
-        "52.4M+ deduplicated lines of Blood across 1,631+ public GitHub repos within 3 days · Windows x86-64 builds · @blood_lang (14.2k followers) · tree-sitter-blood",
-        "Self-hosting zero-unsafe compiler with typed effects, incremental 0.2s checks, native pkg/ui, WASM & Discord (discord.gg/blood-lang)"
-      ],
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types"
-      ],
-      "stackLayer": "foundation"
-    },
-    {
       "slug": "hex",
       "name": "Hex",
       "tagline": "Free, local-first voice dictation & visual screen annotation for macOS, Windows & Linux — 100k+ DAU.",
@@ -283,12 +283,12 @@
       "category": "Native Apps",
       "status": "flagship",
       "featured": true,
-      "stars": 12001,
-      "forks": 952,
+      "stars": 12063,
+      "forks": 959,
       "language": "Rust",
       "license": "MIT",
       "latestRelease": "v3.9.1",
-      "pushedAt": "2026-12-27T02:48:29Z",
+      "pushedAt": "2026-12-27T12:24:16Z",
       "createdAt": "2026-07-17T23:48:56Z",
       "homepage": "https://anoma.ly/hex",
       "githubUrl": "https://github.com/anomalyco/hex",
@@ -362,12 +362,12 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": true,
-      "stars": 2308,
+      "stars": 2313,
       "forks": 81,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.4.0",
-      "pushedAt": "2026-12-26T20:25:21Z",
+      "pushedAt": "2026-12-27T12:09:35Z",
       "createdAt": "2026-12-10T17:27:35Z",
       "homepage": null,
       "githubUrl": "https://github.com/anomalyco/tear",
@@ -418,12 +418,12 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 1890,
-      "forks": 92,
+      "stars": 1921,
+      "forks": 93,
       "language": "Rust",
       "license": null,
-      "latestRelease": "v1.7.0",
-      "pushedAt": "2026-12-27T03:01:47Z",
+      "latestRelease": "v1.7.4",
+      "pushedAt": "2026-12-27T12:04:09Z",
       "createdAt": "2026-12-02T21:57:58Z",
       "homepage": "https://anoma.ly/darkline",
       "githubUrl": "https://github.com/anomalyco/darkline",
@@ -464,12 +464,12 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1627,
+      "stars": 1640,
       "forks": 86,
       "language": "Rust",
       "license": "NOASSERTION",
       "latestRelease": "v0.7.5",
-      "pushedAt": "2026-12-27T03:18:25Z",
+      "pushedAt": "2026-12-27T11:14:41Z",
       "createdAt": "2026-12-08T14:52:28Z",
       "homepage": "https://anoma.ly/baku",
       "githubUrl": "https://github.com/anomalyco/baku",
@@ -521,7 +521,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": true,
-      "stars": 1225,
+      "stars": 1232,
       "forks": 26,
       "language": "TypeScript",
       "license": "OFL-1.1",
@@ -567,7 +567,7 @@
       "category": "Core Stack",
       "status": "new",
       "featured": true,
-      "stars": 918,
+      "stars": 923,
       "forks": 41,
       "language": "Rust",
       "license": "MIT",
@@ -624,8 +624,8 @@
       "category": "Native Apps",
       "status": "new",
       "featured": true,
-      "stars": 317,
-      "forks": 26,
+      "stars": 319,
+      "forks": 27,
       "language": "Blood",
       "license": null,
       "latestRelease": "v0.3.2",
@@ -675,7 +675,7 @@
       "category": "Systems & Blood",
       "status": "new",
       "featured": true,
-      "stars": 23,
+      "stars": 26,
       "forks": 1,
       "language": "Blood",
       "license": "MIT",
@@ -1299,12 +1299,12 @@
       "category": "Core Stack",
       "status": "flagship",
       "featured": false,
-      "stars": 8132,
-      "forks": 2504,
+      "stars": 8142,
+      "forks": 2506,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": null,
-      "pushedAt": "2026-12-27T00:54:51Z",
+      "pushedAt": "2026-12-27T06:44:39Z",
       "createdAt": "2025-06-04T20:51:31Z",
       "homepage": "https://models.dev",
       "githubUrl": "https://github.com/anomalyco/models.dev",
@@ -1411,8 +1411,8 @@
       "category": "Agent Tools",
       "status": "active",
       "featured": false,
-      "stars": 1655,
-      "forks": 133,
+      "stars": 1657,
+      "forks": 134,
       "language": "TypeScript",
       "license": "MIT",
       "latestRelease": "v0.5.2",
@@ -1525,7 +1525,7 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 1167,
+      "stars": 1169,
       "forks": 65,
       "language": "Rust",
       "license": "MIT",
@@ -1584,7 +1584,7 @@
       "category": "Systems & Blood",
       "status": "active",
       "featured": false,
-      "stars": 1044,
+      "stars": 1045,
       "forks": 44,
       "language": "Rust",
       "license": "MIT",
@@ -1637,7 +1637,7 @@
       "category": "Dev & Infra",
       "status": "active",
       "featured": false,
-      "stars": 856,
+      "stars": 858,
       "forks": 61,
       "language": "Rust",
       "license": "MIT",
@@ -1738,7 +1738,7 @@
       "category": "Creative & Media",
       "status": "new",
       "featured": false,
-      "stars": 366,
+      "stars": 368,
       "forks": 16,
       "language": "Rust",
       "license": "Apache-2.0",
@@ -1800,7 +1800,7 @@
       "category": "Native Apps",
       "status": "active",
       "featured": false,
-      "stars": 327,
+      "stars": 329,
       "forks": 36,
       "language": "TypeScript",
       "license": "MIT",
@@ -1909,7 +1909,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 274,
+      "stars": 275,
       "forks": 13,
       "language": "Rust",
       "license": "MIT",
@@ -2098,8 +2098,8 @@
       "category": "Flagship",
       "status": "new",
       "featured": false,
-      "stars": 171,
-      "forks": 90,
+      "stars": 174,
+      "forks": 91,
       "language": "Swift",
       "license": "MIT",
       "latestRelease": "android/v0.9.15",
@@ -2153,7 +2153,7 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 143,
+      "stars": 144,
       "forks": 15,
       "language": "TypeScript",
       "license": null,
@@ -2317,7 +2317,7 @@
       "category": "Dev & Infra",
       "status": "new",
       "featured": false,
-      "stars": 69,
+      "stars": 70,
       "forks": 4,
       "language": "JavaScript",
       "license": "MIT",
@@ -2540,7 +2540,7 @@
       "category": "Native Apps",
       "status": "new",
       "featured": false,
-      "stars": 31,
+      "stars": 32,
       "forks": 2,
       "language": "Rust",
       "license": null,
@@ -2584,7 +2584,7 @@
       "category": "Agent Tools",
       "status": "new",
       "featured": false,
-      "stars": 29,
+      "stars": 30,
       "forks": 8,
       "language": "TypeScript",
       "license": "MIT",
@@ -2651,6 +2651,89 @@
       "stackLayer": "foundation"
     },
     {
+      "slug": "anomaly-rune-ui",
+      "name": "Anomaly Rune UI",
+      "tagline": "Alpha shared Anomaly design system components and interactive showcase built natively on Rune.",
+      "description": "Alpha shared Anomaly UI components and showcase built on Rune",
+      "category": "Core Stack",
+      "status": "new",
+      "featured": false,
+      "stars": 27,
+      "forks": 3,
+      "language": "Rust",
+      "license": null,
+      "latestRelease": null,
+      "pushedAt": "2026-12-24T05:10:57Z",
+      "createdAt": "2026-12-08T22:05:11Z",
+      "homepage": null,
+      "githubUrl": "https://github.com/anomalyco/anomaly-rune-ui",
+      "xUrl": null,
+      "builders": [
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 70
+        }
+      ],
+      "wordmark": null,
+      "logo": null,
+      "heroImage": null,
+      "gallery": [],
+      "video": null,
+      "highlights": [
+        "Shared Rust/Rune UI kit by Kit Langton"
+      ],
+      "topics": [],
+      "stackLayer": "ui"
+    },
+    {
+      "slug": "blood-benchmarks",
+      "name": "Blood Benchmarks",
+      "tagline": "Reproducible, zero-unsafe Blood benchmark suite vs Rust, C, C++, Go, Zig & Rattle with honest gap disclosures.",
+      "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
+      "category": "Systems & Blood",
+      "status": "new",
+      "featured": false,
+      "stars": 26,
+      "forks": 3,
+      "language": "Blood",
+      "license": "MIT",
+      "latestRelease": null,
+      "pushedAt": "2026-12-25T09:11:05Z",
+      "createdAt": "2026-12-22T20:25:51Z",
+      "homepage": "https://blood-lang.org/#bench",
+      "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
+      "xUrl": "https://x.com/kitlangton/status/2135472601015427407",
+      "builders": [
+        {
+          "handle": "kitlangton",
+          "name": "Kit Langton",
+          "commits": 3
+        }
+      ],
+      "wordmark": null,
+      "logo": "/assets/logos/blood.svg",
+      "heroImage": "/assets/products/blood-benchmarks.png",
+      "gallery": [
+        "/assets/products/blood-benchmarks.png",
+        "/assets/demos/blood-benchmarks-stdlib.png",
+        "/assets/demos/blood-benchmarks-gaps.png"
+      ],
+      "video": null,
+      "highlights": [
+        "42 reproducible benchmark suites with 0 unsafe across 113 .blood files (57.8k LOC) gated by bbench statistical A/A checks",
+        "Headline results: 2.37× faster than ripgrep, 15× faster than jq, 3.24× faster 4K PNG decode than libpng, 1.36× smaller gzipped WASM than Rust",
+        "Publishes raw bbench.v1 JSON receipts and an explicit 'Where Blood still trails' honest-gaps chart"
+      ],
+      "topics": [
+        "blood",
+        "benchmarks",
+        "performance",
+        "systems"
+      ],
+      "stackLayer": "foundation"
+    },
+    {
       "slug": "graft",
       "name": "Graft",
       "tagline": "GitHub Desktop rebuilt 1:1 in Rust with Rune.",
@@ -2685,42 +2768,6 @@
       ],
       "topics": [],
       "stackLayer": "apps"
-    },
-    {
-      "slug": "anomaly-rune-ui",
-      "name": "Anomaly Rune UI",
-      "tagline": "Alpha shared Anomaly design system components and interactive showcase built natively on Rune.",
-      "description": "Alpha shared Anomaly UI components and showcase built on Rune",
-      "category": "Core Stack",
-      "status": "new",
-      "featured": false,
-      "stars": 26,
-      "forks": 2,
-      "language": "Rust",
-      "license": null,
-      "latestRelease": null,
-      "pushedAt": "2026-12-24T05:10:57Z",
-      "createdAt": "2026-12-08T22:05:11Z",
-      "homepage": null,
-      "githubUrl": "https://github.com/anomalyco/anomaly-rune-ui",
-      "xUrl": null,
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 70
-        }
-      ],
-      "wordmark": null,
-      "logo": null,
-      "heroImage": null,
-      "gallery": [],
-      "video": null,
-      "highlights": [
-        "Shared Rust/Rune UI kit by Kit Langton"
-      ],
-      "topics": [],
-      "stackLayer": "ui"
     },
     {
       "slug": "opentui-index",
@@ -2766,53 +2813,6 @@
         "tui"
       ],
       "stackLayer": "ui"
-    },
-    {
-      "slug": "blood-benchmarks",
-      "name": "Blood Benchmarks",
-      "tagline": "Reproducible, zero-unsafe Blood benchmark suite vs Rust, C, C++, Go, Zig & Rattle with honest gap disclosures.",
-      "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
-      "category": "Systems & Blood",
-      "status": "new",
-      "featured": false,
-      "stars": 25,
-      "forks": 2,
-      "language": "Blood",
-      "license": "MIT",
-      "latestRelease": null,
-      "pushedAt": "2026-12-25T09:11:05Z",
-      "createdAt": "2026-12-22T20:25:51Z",
-      "homepage": "https://blood-lang.org/#bench",
-      "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
-      "xUrl": "https://x.com/kitlangton/status/2135472601015427407",
-      "builders": [
-        {
-          "handle": "kitlangton",
-          "name": "Kit Langton",
-          "commits": 3
-        }
-      ],
-      "wordmark": null,
-      "logo": "/assets/logos/blood.svg",
-      "heroImage": "/assets/products/blood-benchmarks.png",
-      "gallery": [
-        "/assets/products/blood-benchmarks.png",
-        "/assets/demos/blood-benchmarks-stdlib.png",
-        "/assets/demos/blood-benchmarks-gaps.png"
-      ],
-      "video": null,
-      "highlights": [
-        "42 reproducible benchmark suites with 0 unsafe across 113 .blood files (57.8k LOC) gated by bbench statistical A/A checks",
-        "Headline results: 2.37× faster than ripgrep, 15× faster than jq, 3.24× faster 4K PNG decode than libpng, 1.36× smaller gzipped WASM than Rust",
-        "Publishes raw bbench.v1 JSON receipts and an explicit 'Where Blood still trails' honest-gaps chart"
-      ],
-      "topics": [
-        "blood",
-        "benchmarks",
-        "performance",
-        "systems"
-      ],
-      "stackLayer": "foundation"
     },
     {
       "slug": "radiant",
@@ -3073,7 +3073,7 @@
       "category": "Labs & Arcade",
       "status": "experimental",
       "featured": false,
-      "stars": 17,
+      "stars": 18,
       "forks": 7,
       "language": "TypeScript",
       "license": null,
@@ -8406,22 +8406,13 @@
       "id": "media-31"
     },
     {
-      "title": "OpenTUI",
-      "subtitle": "High-performance Zig + TypeScript library for building rich terminal user interfaces with C-ABI plugins.",
-      "productSlug": "opentui",
-      "kind": "screenshot",
-      "src": "/assets/products/opentui.png",
-      "url": "https://opentui.com/",
-      "id": "media-32"
-    },
-    {
       "title": "Blood",
       "subtitle": "Safe systems programming language with zero unsafe, typed algebraic effects, value semantics & self-hosting compiler.",
       "productSlug": "blood",
       "kind": "screenshot",
       "src": "/assets/products/blood-card.png",
       "url": "https://blood-lang.org",
-      "id": "media-33"
+      "id": "media-32"
     },
     {
       "title": "Blood",
@@ -8430,7 +8421,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blood-ui.png",
       "url": "https://blood-lang.org",
-      "id": "media-34"
+      "id": "media-33"
     },
     {
       "title": "Blood",
@@ -8439,7 +8430,7 @@
       "kind": "screenshot",
       "src": "/assets/products/blood-beat.png",
       "url": "https://blood-lang.org",
-      "id": "media-35"
+      "id": "media-34"
     },
     {
       "title": "Blood",
@@ -8448,6 +8439,15 @@
       "kind": "screenshot",
       "src": "/assets/products/blood.png",
       "url": "https://blood-lang.org",
+      "id": "media-35"
+    },
+    {
+      "title": "OpenTUI",
+      "subtitle": "High-performance Zig + TypeScript library for building rich terminal user interfaces with C-ABI plugins.",
+      "productSlug": "opentui",
+      "kind": "screenshot",
+      "src": "/assets/products/opentui.png",
+      "url": "https://opentui.com/",
       "id": "media-36"
     },
     {
@@ -9234,21 +9234,21 @@
       "id": "media-123"
     },
     {
-      "title": "OpenTUI Mark",
-      "subtitle": "Core Stack · TypeScript",
-      "productSlug": "opentui",
-      "kind": "logo",
-      "src": "/assets/logos/opentui.svg",
-      "url": "https://opentui.com/",
-      "id": "media-124"
-    },
-    {
       "title": "Blood Mark",
       "subtitle": "Systems & Blood · Blood",
       "productSlug": "blood",
       "kind": "logo",
       "src": "/assets/logos/blood.svg",
       "url": "https://blood-lang.org",
+      "id": "media-124"
+    },
+    {
+      "title": "OpenTUI Mark",
+      "subtitle": "Core Stack · TypeScript",
+      "productSlug": "opentui",
+      "kind": "logo",
+      "src": "/assets/logos/opentui.svg",
+      "url": "https://opentui.com/",
       "id": "media-125"
     },
     {
